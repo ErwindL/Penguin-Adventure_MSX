@@ -1,0 +1,11 @@
+*.rom
+*.ROM
+build/
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+__pycache__/
+*.pyc

@@ -1,0 +1,816 @@
+[
+ {
+  "kind": "inline_after_call",
+  "site_bank": 2,
+  "site": "8014",
+  "helper": "4060",
+  "table_bank": 2,
+  "table": "8017",
+  "n": 16,
+  "targets": [
+   "8037",
+   "8060",
+   "8073",
+   "8099",
+   "814B",
+   "81C5",
+   "8278",
+   "83A9",
+   "84E1",
+   "8538",
+   "85D2",
+   "8648",
+   "86C6",
+   "8800",
+   "8806",
+   "8933"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 2,
+  "site": "96FC",
+  "helper": "4060",
+  "table_bank": 2,
+  "table": "96FF",
+  "n": 28,
+  "targets": [
+   "9737",
+   "979D",
+   "9809",
+   "98B0",
+   "9961",
+   "99E0",
+   "9A63",
+   "9ADB",
+   "9B74",
+   "9BF2",
+   "9C80",
+   "9D58",
+   "9D69",
+   "9DBA",
+   "9E1E",
+   "9EAD",
+   "9F80",
+   "9FC9",
+   "A019",
+   "A03B",
+   "A083",
+   "A08A",
+   "A18F",
+   "A211",
+   "A5BE",
+   "A6FD",
+   "A7B3",
+   "A7C8"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "A7CF",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "A7D2",
+  "n": 3,
+  "targets": [
+   "A7D8",
+   "A80A",
+   "A819"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "A988",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "A98B",
+  "n": 28,
+  "targets": [
+   "A9C3",
+   "A9D7",
+   "AA0B",
+   "A9C3",
+   "AA6C",
+   "AA6C",
+   "AA61",
+   "AA75",
+   "AA6C",
+   "A9C3",
+   "A9C3",
+   "AA3F",
+   "AA49",
+   "AA51",
+   "AA51",
+   "A9C3",
+   "A9C3",
+   "A9C3",
+   "AA6C",
+   "AA6C",
+   "A9C3",
+   "AA6C",
+   "AA6C",
+   "AA6C",
+   "AA6C",
+   "AA6C",
+   "AA6C",
+   "A9C3"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "A5C5",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "A5C8",
+  "n": 4,
+  "targets": [
+   "A5D0",
+   "A633",
+   "A669",
+   "A6CB"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "A218",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "A21B",
+  "n": 6,
+  "targets": [
+   "A227",
+   "A25A",
+   "A27A",
+   "A299",
+   "A2CF",
+   "A383"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "A195",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "A198",
+  "n": 3,
+  "targets": [
+   "A19E",
+   "A1BF",
+   "A1EE"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "A090",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "A093",
+  "n": 3,
+  "targets": [
+   "A099",
+   "A0C2",
+   "A16A"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 2,
+  "site": "9690",
+  "helper": "4060",
+  "table_bank": 2,
+  "table": "9693",
+  "n": 24,
+  "targets": [
+   "96C3",
+   "96C3",
+   "96C3",
+   "96C3",
+   "96C9",
+   "96D2",
+   "96C3",
+   "96C4",
+   "96D2",
+   "96C9",
+   "96C9",
+   "96D2",
+   "96EB",
+   "96D2",
+   "96D7",
+   "96DF",
+   "96E5",
+   "96EB",
+   "96C9",
+   "96F0",
+   "96D7",
+   "96F0",
+   "96C9",
+   "96D7"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "BE4A",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "BE4D",
+  "n": 24,
+  "targets": [
+   "BF2B",
+   "BF2B",
+   "BF2B",
+   "BF2B",
+   "BF2B",
+   "BE7D",
+   "BF2B",
+   "BF2B",
+   "BEA6",
+   "BF2B",
+   "BF2B",
+   "BF2B",
+   "BEC0",
+   "BEEC",
+   "BF2B",
+   "BF18",
+   "BF2B",
+   "BF2B",
+   "BF2B",
+   "BF2B",
+   "BF2B",
+   "BF2B",
+   "BF2B",
+   "BF2B"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "B642",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "B645",
+  "n": 5,
+  "targets": [
+   "B64F",
+   "B65F",
+   "B684",
+   "B68E",
+   "B6DF"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "B187",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "B18A",
+  "n": 5,
+  "targets": [
+   "B194",
+   "B195",
+   "B236",
+   "B260",
+   "B28A"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "AFB4",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "AFB7",
+  "n": 3,
+  "targets": [
+   "AFBD",
+   "AFD4",
+   "B0AF"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "AA87",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "AA8A",
+  "n": 3,
+  "targets": [
+   "AB5B",
+   "AC41",
+   "AA90"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 2,
+  "site": "91B9",
+  "helper": "4060",
+  "table_bank": 2,
+  "table": "91BC",
+  "n": 4,
+  "targets": [
+   "91F6",
+   "91C4",
+   "91E2",
+   "91F6"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "B531",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "B534",
+  "n": 3,
+  "targets": [
+   "B558",
+   "B53A",
+   "B559"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "computed_word_table",
+  "site_bank": 9,
+  "site": "A8D0",
+  "helper": null,
+  "table_bank": 9,
+  "table": "A8D1",
+  "n": 15,
+  "targets": [
+   "B581",
+   "B60A",
+   "B60C",
+   "B60E",
+   "B610",
+   "B6F4",
+   "B873",
+   "B909",
+   "B90B",
+   "BAE0",
+   "BB9B",
+   "BCBF",
+   "BD0F",
+   "BE01",
+   "BE52"
+  ],
+  "bank_state": [
+   7,
+   8,
+   9
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "computed_word_table",
+  "site_bank": 9,
+  "site": "A8D0",
+  "helper": null,
+  "table_bank": 9,
+  "table": "A98A",
+  "n": 16,
+  "targets": [
+   "B5AD",
+   "B60B",
+   "B60D",
+   "B60F",
+   "B6C8",
+   "B71B",
+   "B8AE",
+   "B90A",
+   "B9C0",
+   "BB1E",
+   "BC3C",
+   "BCFB",
+   "BD33",
+   "BE51",
+   "BE7E",
+   "AAC9"
+  ],
+  "bank_state": [
+   7,
+   8,
+   9
+  ],
+  "note": "count overridden manually"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 3,
+  "site": "B308",
+  "helper": "4060",
+  "table_bank": 3,
+  "table": "B30B",
+  "n": 4,
+  "targets": [
+   "B313",
+   "B31E",
+   "B331",
+   "B35E"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "inline_after_call",
+  "site_bank": 1,
+  "site": "7082",
+  "helper": "4060",
+  "table_bank": 1,
+  "table": "7085",
+  "n": 38,
+  "targets": [
+   "70D1",
+   "70D1",
+   "7127",
+   "7127",
+   "7127",
+   "7205",
+   "7205",
+   "7242",
+   "7242",
+   "72C4",
+   "72C4",
+   "7317",
+   "7317",
+   "73A3",
+   "73A3",
+   "73A3",
+   "73A4",
+   "73A4",
+   "73FB",
+   "73FB",
+   "744A",
+   "744A",
+   "744A",
+   "744A",
+   "744A",
+   "74A5",
+   "74A5",
+   "74A5",
+   "74A5",
+   "74A5",
+   "74A5",
+   "7530",
+   "7530",
+   "7530",
+   "7530",
+   "7530",
+   "7530",
+   "7530"
+  ],
+  "bank_state": [
+   1,
+   2,
+   3
+  ],
+  "note": "count derived heuristically (stops at code/first target)"
+ },
+ {
+  "kind": "push_ret",
+  "note": "game_frame (2:8000) pushes 8A55h before dispatching via jump_index_inline when E000h < 3; every RET of a state handler lands at 8A55h",
+  "sites": [
+   [
+    0,
+    "427A"
+   ],
+   [
+    0,
+    "42C5"
+   ],
+   [
+    2,
+    "803D"
+   ],
+   [
+    2,
+    "8041"
+   ],
+   [
+    2,
+    "804B"
+   ],
+   [
+    2,
+    "806A"
+   ],
+   [
+    2,
+    "807F"
+   ],
+   [
+    2,
+    "8098"
+   ],
+   [
+    2,
+    "80E7"
+   ],
+   [
+    2,
+    "8154"
+   ],
+   [
+    2,
+    "819F"
+   ],
+   [
+    2,
+    "825B"
+   ],
+   [
+    2,
+    "828A"
+   ],
+   [
+    2,
+    "8299"
+   ],
+   [
+    2,
+    "82AE"
+   ],
+   [
+    2,
+    "82BD"
+   ],
+   [
+    2,
+    "8307"
+   ],
+   [
+    2,
+    "835B"
+   ],
+   [
+    2,
+    "83B9"
+   ],
+   [
+    2,
+    "83D6"
+   ],
+   [
+    2,
+    "8433"
+   ],
+   [
+    2,
+    "846B"
+   ],
+   [
+    2,
+    "84F4"
+   ],
+   [
+    2,
+    "8544"
+   ],
+   [
+    2,
+    "8561"
+   ],
+   [
+    2,
+    "85AB"
+   ],
+   [
+    2,
+    "85DF"
+   ],
+   [
+    2,
+    "862F"
+   ],
+   [
+    2,
+    "8657"
+   ],
+   [
+    2,
+    "86D3"
+   ],
+   [
+    2,
+    "86FC"
+   ],
+   [
+    2,
+    "873E"
+   ],
+   [
+    2,
+    "8772"
+   ],
+   [
+    2,
+    "87E9"
+   ],
+   [
+    2,
+    "8815"
+   ],
+   [
+    2,
+    "8874"
+   ],
+   [
+    2,
+    "8943"
+   ],
+   [
+    3,
+    "BE40"
+   ],
+   [
+    3,
+    "BE45"
+   ],
+   [
+    3,
+    "BE89"
+   ],
+   [
+    3,
+    "BE91"
+   ],
+   [
+    3,
+    "BE9B"
+   ],
+   [
+    3,
+    "BEA5"
+   ],
+   [
+    3,
+    "BEBD"
+   ],
+   [
+    3,
+    "BEC4"
+   ],
+   [
+    3,
+    "BEDE"
+   ],
+   [
+    3,
+    "BEE6"
+   ],
+   [
+    3,
+    "BEEB"
+   ],
+   [
+    3,
+    "BEF0"
+   ],
+   [
+    3,
+    "BF0F"
+   ],
+   [
+    3,
+    "BF17"
+   ],
+   [
+    3,
+    "BF2B"
+   ]
+  ],
+  "target": "8A55",
+  "target_bank": 2
+ },
+ {
+  "kind": "jp_hl_unresolved",
+  "sites": [
+   {
+    "bank": 0,
+    "addr": 16489,
+    "insn": "JP (HL)",
+    "table": null
+   },
+   {
+    "bank": 9,
+    "addr": 43216,
+    "insn": "JP (HL)",
+    "table": "A8D1"
+   },
+   {
+    "bank": 9,
+    "addr": 43216,
+    "insn": "JP (HL)",
+    "table": "A98A"
+   }
+  ]
+ }
+]

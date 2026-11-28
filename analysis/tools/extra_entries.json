@@ -1,0 +1,23 @@
+{
+ "entries": [
+  {
+   "bank": 0,
+   "addr": "40F7",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "Konami Game Master hook (header 'CD' at 4010h points here); not reached in normal play"
+  }
+ ],
+ "no_return": [],
+ "table_len": [
+  {
+   "bank": 9,
+   "table": "A98A",
+   "n": 16,
+   "why": "word 16 = AAC9 is clearly code (LD A,(IX+31)...); words 17+ (7EDD, A712) are garbage"
+  }
+ ]
+}

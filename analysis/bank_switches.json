@@ -1,0 +1,3600 @@
+[
+ {
+  "bank": 0,
+  "addr": "4029",
+  "window": "8000",
+  "value": 14,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "402D",
+  "window": "A000",
+  "value": 15,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4037",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "403D",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4074",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4079",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "407F",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "40E3",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "40E8",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "40EE",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "415C",
+  "window": "8000",
+  "value": 14,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4164",
+  "window": "A000",
+  "value": 15,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4173",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4173",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "417C",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "417C",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "41D4",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "41D9",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "41DF",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4211",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4216",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "421C",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "45D0",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "45D5",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "45DB",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4607",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "460C",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4612",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4737",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4741",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "478C",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4796",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "47A0",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "47AA",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "47CB",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "47D5",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "47E9",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "47EE",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "47F4",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4808",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "480D",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4813",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4822",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4827",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "482D",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4888",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "488D",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4893",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "48A6",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "48AB",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "48B1",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "48CA",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "48CF",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "48D5",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "48E9",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "48EE",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "48F4",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4903",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4908",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "490E",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4982",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4987",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "498D",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "499C",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "49A1",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "49A7",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "49D9",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "49DE",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "49E4",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4A03",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4A08",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4A0E",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4A76",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4A7B",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4A81",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4BC6",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4BCB",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4BD1",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4C25",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4C2A",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4C30",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4C3F",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4C44",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4C4A",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4CBE",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4CC3",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4CC9",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4CDE",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4CE3",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4CE9",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4D6C",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4D71",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4D77",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4D8C",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4D91",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4D97",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4E07",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4E0C",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4E12",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4E27",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4E2C",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4E32",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4EA3",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4EA8",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4EAE",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4ECC",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4ED1",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4ED7",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4F48",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4F4D",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4F53",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4F68",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4F6D",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4F73",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4F99",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4F9E",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4FA4",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4FBD",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4FC2",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "4FC8",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "501A",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "501F",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5025",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "503A",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "503F",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5045",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5097",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "509C",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "50A2",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "50B7",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "50BC",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "50C2",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5114",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5119",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "511F",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5134",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5139",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "513F",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5153",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5158",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "515E",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "517F",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5184",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "518A",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "51BA",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "51BF",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "51C5",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "51D4",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "51D9",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "51DF",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "51FF",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5204",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "520A",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5219",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "521E",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5224",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5243",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5248",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "524E",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "525D",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5262",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5268",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5287",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "528C",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5292",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "52A1",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "52A6",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "52AC",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "52F7",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "52FC",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5302",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5311",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5316",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "531C",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5367",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "536C",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5372",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5381",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5386",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "538C",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "53BC",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "53C1",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "53C7",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "53D6",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "53DB",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "53E1",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5411",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5416",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "541C",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "542B",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5430",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5436",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5485",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "548A",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5490",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "549F",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "54A4",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "54AA",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "54F9",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "54FE",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5504",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5513",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5518",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "551E",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "554E",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5553",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5559",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5568",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "556D",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5573",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "55E4",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "55E9",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "55EF",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "55FE",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5603",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5609",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "564C",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5651",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5657",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "566E",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5673",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5679",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "568D",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5692",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5698",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "56A7",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "56AC",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "56B2",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "56C6",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "56CB",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "56D1",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "56E0",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "56E5",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "56EB",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5704",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5709",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "570F",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "571E",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5723",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5729",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "573D",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5742",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5748",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5757",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "575C",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5762",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5776",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "577B",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5781",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5790",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5795",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "579B",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "57AF",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "57B4",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "57BA",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "57C9",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "57CE",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "57D4",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "57E8",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "57ED",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "57F3",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5802",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5807",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "580D",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "589E",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "58A3",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "58A9",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "58B8",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "58BD",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "58C3",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "58DD",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "58E2",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "58E8",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "58F7",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "58FC",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5902",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5919",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "591E",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5924",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5933",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5938",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "593E",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5961",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5966",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "596C",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "597B",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5980",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5986",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5997",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "599C",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "59A2",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "59B6",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "59BB",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "59C1",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "59D0",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "59D5",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "59DB",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "59EF",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "59F4",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "59FA",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A09",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A0E",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A14",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A28",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A2D",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A33",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A42",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A47",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A4D",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A61",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A66",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A6C",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A7B",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A80",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A86",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A9A",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5A9F",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5AA5",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5AB4",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5AB9",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5ABF",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5AD3",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5AD8",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5ADE",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5AED",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5AF2",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5AF8",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B0C",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B11",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B17",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B26",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B2B",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B31",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B45",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B4A",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B50",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B5F",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B64",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B6A",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B7E",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B83",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B89",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5B9B",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5BA0",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5BA6",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5BBD",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5BC2",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5BC8",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5BDB",
+  "window": "6000",
+  "value": 4,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5BE0",
+  "window": "8000",
+  "value": 5,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5BE6",
+  "window": "A000",
+  "value": 6,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5BFD",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5C02",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5C08",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5C2C",
+  "window": "6000",
+  "value": 7,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5C31",
+  "window": "8000",
+  "value": 8,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5C37",
+  "window": "A000",
+  "value": 9,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5C58",
+  "window": "6000",
+  "value": 1,
+  "insn": "LD (68FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5C5D",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5C63",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5C6E",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5C78",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5EAA",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5EB4",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5EEF",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 0,
+  "addr": "5EF9",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "602D",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6037",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "604A",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6054",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "605F",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6069",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6079",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6083",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "608E",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6098",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "60AB",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "60B5",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "60C0",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "60CA",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "60DA",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "60E4",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "60EF",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "60F9",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "610C",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6116",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6121",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "612B",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "613B",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6145",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6150",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "615A",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "616A",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6174",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "617F",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6189",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6199",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "61A3",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "61AE",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "61B8",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "61CB",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "61D5",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6202",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "620C",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "623A",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6244",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "624F",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6259",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6292",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "629C",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "62F2",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "62FC",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6311",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "631B",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6326",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6330",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "635E",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6368",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6373",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "637D",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "63AA",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "63B4",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "63BF",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "63C9",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "63EB",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "63F5",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6400",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "640A",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "642D",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6437",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6442",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "644C",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6464",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "646E",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "653C",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6546",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6595",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "659F",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "669A",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "66A4",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "66F1",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "66FB",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6725",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "672F",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "673F",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6749",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6787",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6791",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "67B0",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "67BA",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6840",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "684A",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "68E5",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "68EF",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6946",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6950",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "695A",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6964",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "69AD",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "69B7",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6AE7",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6AF1",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6B2F",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6B39",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6B43",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6B4D",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6B80",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6B8A",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6B9A",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6BA4",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6BC6",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6BD0",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6C3D",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6C47",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6F5F",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6F69",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6F74",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "6F7E",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7B61",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7B6B",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7B88",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7B92",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7BC7",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7BD1",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7BEA",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7BF4",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7C04",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7C0E",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7C41",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7C4B",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7C8D",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7C97",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7CA2",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7CAC",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7CFB",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7D05",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7D77",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7D81",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7D9F",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7DA9",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7DB6",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7DC0",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7DD8",
+  "window": "8000",
+  "value": 12,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7DE2",
+  "window": "A000",
+  "value": 13,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7DFA",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7E04",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7E14",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7E1E",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7E30",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7E3A",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7F14",
+  "window": "8000",
+  "value": 10,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7F1E",
+  "window": "A000",
+  "value": 11,
+  "insn": "LD (78FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7F4B",
+  "window": "8000",
+  "value": 2,
+  "insn": "LD (70FFh),A"
+ },
+ {
+  "bank": 1,
+  "addr": "7F55",
+  "window": "A000",
+  "value": 3,
+  "insn": "LD (78FFh),A"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "bank": 0,
+  "addr": "4273",
+  "insn": "OUTI",
+  "port": "VDP data port, C = (0007h) from BIOS ROM (=98h on MSX)"
+ },
+ {
+  "bank": 0,
+  "addr": "4286",
+  "insn": "OUT (C),A",
+  "port": "VDP data port, C = (0007h) from BIOS ROM (=98h on MSX)"
+ },
+ {
+  "bank": 0,
+  "addr": "43A1",
+  "insn": "OUT (C),A",
+  "port": "VDP data port, C = (0007h) from BIOS ROM (=98h on MSX)"
+ },
+ {
+  "bank": 0,
+  "addr": "43AC",
+  "insn": "OUT (C),A",
+  "port": "VDP data port, C = (0007h) from BIOS ROM (=98h on MSX)"
+ },
+ {
+  "bank": 0,
+  "addr": "43F2",
+  "insn": "OUT (C),A",
+  "port": "VDP data port, C = (0007h) from BIOS ROM (=98h on MSX)"
+ }
+]

@@ -1,0 +1,696 @@
+[
+ {
+  "target": "0020",
+  "name": "DCOMPR",
+  "count": 20,
+  "by_kind": {
+   "rst": 20
+  },
+  "sites": [
+   {
+    "bank": 1,
+    "addr": "652F",
+    "kind": "rst"
+   },
+   {
+    "bank": 1,
+    "addr": "65D2",
+    "kind": "rst"
+   },
+   {
+    "bank": 1,
+    "addr": "65D8",
+    "kind": "rst"
+   },
+   {
+    "bank": 1,
+    "addr": "65DF",
+    "kind": "rst"
+   },
+   {
+    "bank": 1,
+    "addr": "65E6",
+    "kind": "rst"
+   },
+   {
+    "bank": 1,
+    "addr": "65ED",
+    "kind": "rst"
+   },
+   {
+    "bank": 1,
+    "addr": "65F4",
+    "kind": "rst"
+   },
+   {
+    "bank": 1,
+    "addr": "65FB",
+    "kind": "rst"
+   },
+   {
+    "bank": 1,
+    "addr": "6602",
+    "kind": "rst"
+   },
+   {
+    "bank": 1,
+    "addr": "6609",
+    "kind": "rst"
+   },
+   {
+    "bank": 1,
+    "addr": "66CE",
+    "kind": "rst"
+   },
+   {
+    "bank": 1,
+    "addr": "66E6",
+    "kind": "rst"
+   },
+   {
+    "bank": 2,
+    "addr": "92B2",
+    "kind": "rst"
+   },
+   {
+    "bank": 2,
+    "addr": "92B8",
+    "kind": "rst"
+   },
+   {
+    "bank": 2,
+    "addr": "9EEE",
+    "kind": "rst"
+   },
+   {
+    "bank": 2,
+    "addr": "9EF4",
+    "kind": "rst"
+   },
+   {
+    "bank": 3,
+    "addr": "B500",
+    "kind": "rst"
+   },
+   {
+    "bank": 3,
+    "addr": "B8B7",
+    "kind": "rst"
+   },
+   {
+    "bank": 3,
+    "addr": "BB37",
+    "kind": "rst"
+   },
+   {
+    "bank": 9,
+    "addr": "A84B",
+    "kind": "rst"
+   }
+  ]
+ },
+ {
+  "target": "0024",
+  "name": "ENASLT",
+  "count": 1,
+  "by_kind": {
+   "call": 1
+  },
+  "sites": [
+   {
+    "bank": 0,
+    "addr": "40A2",
+    "kind": "call"
+   }
+  ]
+ },
+ {
+  "target": "0047",
+  "name": "WRTVDP",
+  "count": 2,
+  "by_kind": {
+   "call": 1,
+   "jp": 1
+  },
+  "sites": [
+   {
+    "bank": 0,
+    "addr": "44A8",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "44B8",
+    "kind": "jp"
+   }
+  ]
+ },
+ {
+  "target": "004A",
+  "name": "RDVRM",
+  "count": 2,
+  "by_kind": {
+   "call": 2
+  },
+  "sites": [
+   {
+    "bank": 2,
+    "addr": "8B68",
+    "kind": "call"
+   },
+   {
+    "bank": 3,
+    "addr": "BA87",
+    "kind": "call"
+   }
+  ]
+ },
+ {
+  "target": "004D",
+  "name": "WRTVRM",
+  "count": 51,
+  "by_kind": {
+   "call": 44,
+   "jp": 7
+  },
+  "sites": [
+   {
+    "bank": 0,
+    "addr": "42CA",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "4539",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "4541",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "4549",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "4551",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "5E16",
+    "kind": "jp"
+   },
+   {
+    "bank": 1,
+    "addr": "6D4C",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6D52",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6D5C",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6D62",
+    "kind": "jp"
+   },
+   {
+    "bank": 1,
+    "addr": "6D66",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6D6B",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6D74",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6D79",
+    "kind": "jp"
+   },
+   {
+    "bank": 1,
+    "addr": "6D80",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6D89",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6D96",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6D9F",
+    "kind": "jp"
+   },
+   {
+    "bank": 1,
+    "addr": "6DA6",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6DAE",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6DBA",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6DC2",
+    "kind": "jp"
+   },
+   {
+    "bank": 1,
+    "addr": "6DFC",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6E01",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6EAF",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6EB4",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6EBB",
+    "kind": "call"
+   },
+   {
+    "bank": 1,
+    "addr": "6EC1",
+    "kind": "jp"
+   },
+   {
+    "bank": 2,
+    "addr": "815A",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8162",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "816A",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "81FC",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8219",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8221",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8229",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8758",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "887E",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8886",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "888E",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8AAC",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8AD7",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8B75",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8BCA",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8BCF",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8BE2",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8BE9",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8BFB",
+    "kind": "jp"
+   },
+   {
+    "bank": 2,
+    "addr": "8C59",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "9420",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "9429",
+    "kind": "call"
+   },
+   {
+    "bank": 3,
+    "addr": "BA8E",
+    "kind": "call"
+   }
+  ]
+ },
+ {
+  "target": "0053",
+  "name": "SETWRT",
+  "count": 3,
+  "by_kind": {
+   "call": 3
+  },
+  "sites": [
+   {
+    "bank": 0,
+    "addr": "423C",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "4386",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "43B6",
+    "kind": "call"
+   }
+  ]
+ },
+ {
+  "target": "0056",
+  "name": "FILVRM",
+  "count": 5,
+  "by_kind": {
+   "jp": 1,
+   "call": 4
+  },
+  "sites": [
+   {
+    "bank": 0,
+    "addr": "4239",
+    "kind": "jp"
+   },
+   {
+    "bank": 0,
+    "addr": "4297",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "449B",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "49BE",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "8A9D",
+    "kind": "call"
+   }
+  ]
+ },
+ {
+  "target": "005C",
+  "name": "LDIRVM",
+  "count": 1,
+  "by_kind": {
+   "jp": 1
+  },
+  "sites": [
+   {
+    "bank": 0,
+    "addr": "4290",
+    "kind": "jp"
+   }
+  ]
+ },
+ {
+  "target": "0093",
+  "name": "WRTPSG",
+  "count": 10,
+  "by_kind": {
+   "call": 8,
+   "jp": 2
+  },
+  "sites": [
+   {
+    "bank": 0,
+    "addr": "448D",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "44CC",
+    "kind": "call"
+   },
+   {
+    "bank": 14,
+    "addr": "8078",
+    "kind": "jp"
+   },
+   {
+    "bank": 14,
+    "addr": "812C",
+    "kind": "call"
+   },
+   {
+    "bank": 14,
+    "addr": "8134",
+    "kind": "call"
+   },
+   {
+    "bank": 14,
+    "addr": "8146",
+    "kind": "call"
+   },
+   {
+    "bank": 14,
+    "addr": "81E0",
+    "kind": "call"
+   },
+   {
+    "bank": 14,
+    "addr": "81E8",
+    "kind": "jp"
+   },
+   {
+    "bank": 14,
+    "addr": "8308",
+    "kind": "call"
+   },
+   {
+    "bank": 14,
+    "addr": "830E",
+    "kind": "call"
+   }
+  ]
+ },
+ {
+  "target": "0096",
+  "name": "RDPSG",
+  "count": 1,
+  "by_kind": {
+   "call": 1
+  },
+  "sites": [
+   {
+    "bank": 0,
+    "addr": "44D2",
+    "kind": "call"
+   }
+  ]
+ },
+ {
+  "target": "0138",
+  "name": "RSLREG",
+  "count": 1,
+  "by_kind": {
+   "call": 1
+  },
+  "sites": [
+   {
+    "bank": 0,
+    "addr": "4086",
+    "kind": "call"
+   }
+  ]
+ },
+ {
+  "target": "013E",
+  "name": "RDVDP",
+  "count": 2,
+  "by_kind": {
+   "call": 2
+  },
+  "sites": [
+   {
+    "bank": 0,
+    "addr": "4023",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "40D9",
+    "kind": "call"
+   }
+  ]
+ },
+ {
+  "target": "0141",
+  "name": "SNSMAT",
+  "count": 13,
+  "by_kind": {
+   "call": 13
+  },
+  "sites": [
+   {
+    "bank": 0,
+    "addr": "44DC",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "44F6",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "4502",
+    "kind": "call"
+   },
+   {
+    "bank": 0,
+    "addr": "450F",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "9524",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "9542",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "9560",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "957D",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "959B",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "95B8",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "95D5",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "95F1",
+    "kind": "call"
+   },
+   {
+    "bank": 2,
+    "addr": "960E",
+    "kind": "call"
+   }
+  ]
+ }
+]

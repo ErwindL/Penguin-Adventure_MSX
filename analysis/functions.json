@@ -1,0 +1,6089 @@
+{
+ "_doc": "One entry per function entry point. bank = 8KB ROM bank (file offset bank*0x2000), addr/end = CPU address in its window (end exclusive, max over reachable insns of the entry bank). bank_states = mapping of windows 6000/8000/A000 seen at entry (hex bank numbers, - = unknown).",
+ "functions": [
+  {
+   "bank": 0,
+   "addr": "4023",
+   "end": "4055",
+   "name": "irq_hkeyi_handler",
+   "reason": "hook FD9Bh",
+   "n_insns": 23,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4055",
+   "end": "4056",
+   "name": "add_hl_2a",
+   "reason": "call",
+   "n_insns": 1,
+   "bank_states": [
+    "123",
+    "1AB",
+    "1CD",
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4056",
+   "end": "405B",
+   "name": "add_hl_a",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123",
+    "1AB",
+    "1CD",
+    "456",
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "405B",
+   "end": "4060",
+   "name": "add_de_a",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123",
+    "1AB",
+    "456",
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4060",
+   "end": "406A",
+   "name": "jump_index_inline",
+   "reason": "call",
+   "n_insns": 8,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "406A",
+   "end": "40F7",
+   "name": "cart_init",
+   "reason": "cart INIT",
+   "n_insns": 80,
+   "bank_states": [
+    "---"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "40F7",
+   "end": "4120",
+   "name": "fn_00_40F7",
+   "reason": "Konami Game Master hook (header 'CD' at 4010h points here); not reached in normal play",
+   "n_insns": 18,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "413A",
+   "end": "418C",
+   "name": "fn_00_413A",
+   "reason": "call",
+   "n_insns": 39,
+   "bank_states": [
+    "123",
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4145",
+   "end": "418C",
+   "name": "sound_command",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "418C",
+   "end": "41AC",
+   "name": "fn_00_418C",
+   "reason": "call",
+   "n_insns": 24,
+   "bank_states": [
+    "1AB",
+    "1CD"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "41AD",
+   "end": "41BE",
+   "name": "fn_00_41AD",
+   "reason": "call",
+   "n_insns": 15,
+   "bank_states": [
+    "1AB"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "41BF",
+   "end": "41CD",
+   "name": "fn_00_41BF",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "1AB",
+    "1CD"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4224",
+   "end": "423C",
+   "name": "fn_00_4224",
+   "reason": "call",
+   "n_insns": 6,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4232",
+   "end": "423C",
+   "name": "fn_00_4232",
+   "reason": "call",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "423C",
+   "end": "4244",
+   "name": "fn_00_423C",
+   "reason": "call",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4244",
+   "end": "424B",
+   "name": "fn_00_4244",
+   "reason": "call",
+   "n_insns": 7,
+   "bank_states": [
+    "123",
+    "1AB",
+    "1CD",
+    "456",
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "424B",
+   "end": "427B",
+   "name": "fn_00_424B",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4258",
+   "end": "427B",
+   "name": "fn_00_4258",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4265",
+   "end": "427B",
+   "name": "fn_00_4265",
+   "reason": "call",
+   "n_insns": 11,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "427B",
+   "end": "428F",
+   "name": "fn_00_427B",
+   "reason": "call",
+   "n_insns": 11,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "428F",
+   "end": "4293",
+   "name": "fn_00_428F",
+   "reason": "call",
+   "n_insns": 2,
+   "bank_states": [
+    "123",
+    "1CD",
+    "456"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4293",
+   "end": "42A4",
+   "name": "fn_00_4293",
+   "reason": "call",
+   "n_insns": 11,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "42A4",
+   "end": "42BC",
+   "name": "fn_00_42A4",
+   "reason": "call",
+   "n_insns": 15,
+   "bank_states": [
+    "456"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "42A8",
+   "end": "42BC",
+   "name": "fn_00_42A8",
+   "reason": "call",
+   "n_insns": 14,
+   "bank_states": [
+    "456"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "42BC",
+   "end": "42BE",
+   "name": "fn_00_42BC",
+   "reason": "call",
+   "n_insns": 1,
+   "bank_states": [
+    "123",
+    "1AB",
+    "1CD"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "42BE",
+   "end": "42D0",
+   "name": "fn_00_42BE",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "123",
+    "1AB",
+    "1CD"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "42D0",
+   "end": "42DF",
+   "name": "fn_00_42D0",
+   "reason": "call",
+   "n_insns": 10,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "42DF",
+   "end": "42E8",
+   "name": "fn_00_42DF",
+   "reason": "call",
+   "n_insns": 3,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "42E8",
+   "end": "42ED",
+   "name": "fn_00_42E8",
+   "reason": "call",
+   "n_insns": 2,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "42ED",
+   "end": "42FB",
+   "name": "fn_00_42ED",
+   "reason": "call",
+   "n_insns": 9,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "42FB",
+   "end": "4332",
+   "name": "fn_00_42FB",
+   "reason": "call",
+   "n_insns": 19,
+   "bank_states": [
+    "123",
+    "1CD"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4332",
+   "end": "4381",
+   "name": "fn_00_4332",
+   "reason": "call",
+   "n_insns": 27,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4381",
+   "end": "4386",
+   "name": "fn_00_4381",
+   "reason": "call",
+   "n_insns": 2,
+   "bank_states": [
+    "1AB",
+    "1CD",
+    "456",
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4386",
+   "end": "43B3",
+   "name": "fn_00_4386",
+   "reason": "call",
+   "n_insns": 28,
+   "bank_states": [
+    "1AB",
+    "1CD",
+    "456",
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "43B3",
+   "end": "43E6",
+   "name": "fn_00_43B3",
+   "reason": "call",
+   "n_insns": 27,
+   "bank_states": [
+    "456",
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "43E6",
+   "end": "43F9",
+   "name": "fn_00_43E6",
+   "reason": "call",
+   "n_insns": 13,
+   "bank_states": [
+    "456",
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "43F9",
+   "end": "4485",
+   "name": "fn_00_43F9",
+   "reason": "call",
+   "n_insns": 57,
+   "bank_states": [
+    "1AB",
+    "1CD",
+    "456",
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4402",
+   "end": "440D",
+   "name": "fn_00_4402",
+   "reason": "call",
+   "n_insns": 8,
+   "bank_states": [
+    "1AB",
+    "1CD",
+    "456",
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4485",
+   "end": "449E",
+   "name": "sound_init",
+   "reason": "call",
+   "n_insns": 13,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "449E",
+   "end": "44AE",
+   "name": "fn_00_449E",
+   "reason": "call",
+   "n_insns": 10,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "44B6",
+   "end": "44BB",
+   "name": "fn_00_44B6",
+   "reason": "call",
+   "n_insns": 2,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "44BB",
+   "end": "44BE",
+   "name": "read_input",
+   "reason": "call",
+   "n_insns": 1,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "44BE",
+   "end": "44C1",
+   "name": "fn_00_44BE",
+   "reason": "call",
+   "n_insns": 1,
+   "bank_states": [
+    "123",
+    "1AB"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "44C1",
+   "end": "44C8",
+   "name": "fn_00_44C1",
+   "reason": "call",
+   "n_insns": 7,
+   "bank_states": [
+    "123",
+    "1AB"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "44C8",
+   "end": "451C",
+   "name": "read_joystick_keyboard",
+   "reason": "call",
+   "n_insns": 58,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "451C",
+   "end": "463F",
+   "name": "fn_00_451C",
+   "reason": "call",
+   "n_insns": 168,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    1
+   ]
+  },
+  {
+   "bank": 0,
+   "addr": "463F",
+   "end": "4660",
+   "name": "fn_00_463F",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4660",
+   "end": "46E3",
+   "name": "fn_00_4660",
+   "reason": "call",
+   "n_insns": 51,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "46E3",
+   "end": "4708",
+   "name": "fn_00_46E3",
+   "reason": "call",
+   "n_insns": 13,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4708",
+   "end": "47E2",
+   "name": "fn_00_4708",
+   "reason": "call",
+   "n_insns": 120,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "47E2",
+   "end": "481B",
+   "name": "fn_00_47E2",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "481B",
+   "end": "48FC",
+   "name": "fn_00_481B",
+   "reason": "call",
+   "n_insns": 99,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "48C3",
+   "end": "48FC",
+   "name": "fn_00_48C3",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "48FC",
+   "end": "4995",
+   "name": "fn_00_48FC",
+   "reason": "call",
+   "n_insns": 69,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4995",
+   "end": "4A89",
+   "name": "fn_00_4995",
+   "reason": "call",
+   "n_insns": 94,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "49D2",
+   "end": "4A89",
+   "name": "fn_00_49D2",
+   "reason": "call",
+   "n_insns": 87,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "49FC",
+   "end": "4A89",
+   "name": "fn_00_49FC",
+   "reason": "call",
+   "n_insns": 86,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4BBF",
+   "end": "4C38",
+   "name": "fn_00_4BBF",
+   "reason": "call",
+   "n_insns": 57,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4C38",
+   "end": "4CD1",
+   "name": "fn_00_4C38",
+   "reason": "call",
+   "n_insns": 69,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4CD1",
+   "end": "4D7F",
+   "name": "fn_00_4CD1",
+   "reason": "call",
+   "n_insns": 80,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4D7F",
+   "end": "4E1A",
+   "name": "fn_00_4D7F",
+   "reason": "call",
+   "n_insns": 73,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4E1A",
+   "end": "4EB6",
+   "name": "fn_00_4E1A",
+   "reason": "call",
+   "n_insns": 72,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4EB6",
+   "end": "4F5B",
+   "name": "fn_00_4EB6",
+   "reason": "call",
+   "n_insns": 78,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4F5B",
+   "end": "4FAC",
+   "name": "fn_00_4F5B",
+   "reason": "call",
+   "n_insns": 44,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "4FAC",
+   "end": "502D",
+   "name": "fn_00_4FAC",
+   "reason": "call",
+   "n_insns": 62,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "502D",
+   "end": "50AA",
+   "name": "fn_00_502D",
+   "reason": "call",
+   "n_insns": 60,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "50AA",
+   "end": "5127",
+   "name": "fn_00_50AA",
+   "reason": "call",
+   "n_insns": 60,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5127",
+   "end": "5166",
+   "name": "fn_00_5127",
+   "reason": "call",
+   "n_insns": 38,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "51CD",
+   "end": "5212",
+   "name": "fn_00_51CD",
+   "reason": "call",
+   "n_insns": 39,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5212",
+   "end": "5256",
+   "name": "fn_00_5212",
+   "reason": "call",
+   "n_insns": 39,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5256",
+   "end": "529A",
+   "name": "fn_00_5256",
+   "reason": "call",
+   "n_insns": 39,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "529A",
+   "end": "530A",
+   "name": "fn_00_529A",
+   "reason": "call",
+   "n_insns": 57,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "530A",
+   "end": "537A",
+   "name": "fn_00_530A",
+   "reason": "call",
+   "n_insns": 57,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "537A",
+   "end": "53CF",
+   "name": "fn_00_537A",
+   "reason": "call",
+   "n_insns": 45,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "53CF",
+   "end": "5424",
+   "name": "fn_00_53CF",
+   "reason": "call",
+   "n_insns": 45,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5424",
+   "end": "5498",
+   "name": "fn_00_5424",
+   "reason": "call",
+   "n_insns": 57,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5498",
+   "end": "550C",
+   "name": "fn_00_5498",
+   "reason": "call",
+   "n_insns": 57,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "550C",
+   "end": "5561",
+   "name": "fn_00_550C",
+   "reason": "call",
+   "n_insns": 45,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5561",
+   "end": "55F7",
+   "name": "fn_00_5561",
+   "reason": "call",
+   "n_insns": 69,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "55F7",
+   "end": "565F",
+   "name": "fn_00_55F7",
+   "reason": "call",
+   "n_insns": 57,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5667",
+   "end": "56A0",
+   "name": "fn_00_5667",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "56A0",
+   "end": "56D9",
+   "name": "fn_00_56A0",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "56D9",
+   "end": "5717",
+   "name": "fn_00_56D9",
+   "reason": "call",
+   "n_insns": 37,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5717",
+   "end": "5750",
+   "name": "fn_00_5717",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5750",
+   "end": "5789",
+   "name": "fn_00_5750",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5789",
+   "end": "57C2",
+   "name": "fn_00_5789",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "57C2",
+   "end": "57FB",
+   "name": "fn_00_57C2",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "57FB",
+   "end": "58B1",
+   "name": "fn_00_57FB",
+   "reason": "call",
+   "n_insns": 84,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "58B1",
+   "end": "58F0",
+   "name": "fn_00_58B1",
+   "reason": "call",
+   "n_insns": 37,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5974",
+   "end": "5990",
+   "name": "fn_00_5974",
+   "reason": "call",
+   "n_insns": 50,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5990",
+   "end": "59C9",
+   "name": "fn_00_5990",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "59C9",
+   "end": "5A02",
+   "name": "fn_00_59C9",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5A02",
+   "end": "5A3B",
+   "name": "fn_00_5A02",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5A3B",
+   "end": "5A74",
+   "name": "fn_00_5A3B",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5A74",
+   "end": "5AAD",
+   "name": "fn_00_5A74",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5B1F",
+   "end": "5B58",
+   "name": "fn_00_5B1F",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5B58",
+   "end": "5B91",
+   "name": "fn_00_5B58",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5B91",
+   "end": "5BB6",
+   "name": "fn_00_5B91",
+   "reason": "call",
+   "n_insns": 20,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5BB6",
+   "end": "5BF3",
+   "name": "fn_00_5BB6",
+   "reason": "call",
+   "n_insns": 19,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5BD4",
+   "end": "5BF3",
+   "name": "fn_00_5BD4",
+   "reason": "call",
+   "n_insns": 18,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5BF3",
+   "end": "5C10",
+   "name": "fn_00_5BF3",
+   "reason": "call",
+   "n_insns": 18,
+   "bank_states": [
+    "456"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5C10",
+   "end": "5C6B",
+   "name": "fn_00_5C10",
+   "reason": "call",
+   "n_insns": 48,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5C6B",
+   "end": "5C95",
+   "name": "fn_00_5C6B",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5C95",
+   "end": "5CD6",
+   "name": "fn_00_5C95",
+   "reason": "call",
+   "n_insns": 24,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5CD6",
+   "end": "5DCF",
+   "name": "fn_00_5CD6",
+   "reason": "call",
+   "n_insns": 124,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5DCF",
+   "end": "5E1E",
+   "name": "fn_00_5DCF",
+   "reason": "call",
+   "n_insns": 39,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5E1E",
+   "end": "5E2B",
+   "name": "fn_00_5E1E",
+   "reason": "call",
+   "n_insns": 6,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5E2B",
+   "end": "5E35",
+   "name": "fn_00_5E2B",
+   "reason": "call",
+   "n_insns": 6,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5E35",
+   "end": "5E3A",
+   "name": "fn_00_5E35",
+   "reason": "call",
+   "n_insns": 3,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5E6E",
+   "end": "5F35",
+   "name": "fn_00_5E6E",
+   "reason": "call",
+   "n_insns": 92,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 0,
+   "addr": "5F77",
+   "end": "5F99",
+   "name": "fn_00_5F77",
+   "reason": "call",
+   "n_insns": 15,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6000",
+   "end": "61DD",
+   "name": "fn_01_6000",
+   "reason": "call",
+   "n_insns": 233,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "61DD",
+   "end": "61FF",
+   "name": "fn_01_61DD",
+   "reason": "call",
+   "n_insns": 16,
+   "bank_states": [
+    "1CD"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "61FF",
+   "end": "624C",
+   "name": "fn_01_61FF",
+   "reason": "call",
+   "n_insns": 43,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "624C",
+   "end": "62A4",
+   "name": "fn_01_624C",
+   "reason": "call",
+   "n_insns": 44,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "62A4",
+   "end": "62AD",
+   "name": "fn_01_62A4",
+   "reason": "call",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "62AD",
+   "end": "62B8",
+   "name": "fn_01_62AD",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "62B8",
+   "end": "62CB",
+   "name": "fn_01_62B8",
+   "reason": "call",
+   "n_insns": 8,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "62BC",
+   "end": "62CB",
+   "name": "fn_01_62BC",
+   "reason": "call",
+   "n_insns": 7,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "62CB",
+   "end": "62E0",
+   "name": "fn_01_62CB",
+   "reason": "call",
+   "n_insns": 9,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "62EF",
+   "end": "6323",
+   "name": "fn_01_62EF",
+   "reason": "call",
+   "n_insns": 25,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6323",
+   "end": "6370",
+   "name": "fn_01_6323",
+   "reason": "call",
+   "n_insns": 36,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6370",
+   "end": "63BC",
+   "name": "fn_01_6370",
+   "reason": "call",
+   "n_insns": 41,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "63BC",
+   "end": "63FD",
+   "name": "fn_01_63BC",
+   "reason": "call",
+   "n_insns": 34,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "63FD",
+   "end": "643F",
+   "name": "fn_01_63FD",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "643F",
+   "end": "6476",
+   "name": "fn_01_643F",
+   "reason": "call",
+   "n_insns": 28,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6476",
+   "end": "64C6",
+   "name": "fn_01_6476",
+   "reason": "call",
+   "n_insns": 43,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "64E7",
+   "end": "64F0",
+   "name": "fn_01_64E7",
+   "reason": "call",
+   "n_insns": 6,
+   "bank_states": [
+    "1CD"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "64F0",
+   "end": "6507",
+   "name": "fn_01_64F0",
+   "reason": "call",
+   "n_insns": 15,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6507",
+   "end": "66DA",
+   "name": "fn_01_6507",
+   "reason": "call",
+   "n_insns": 134,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6539",
+   "end": "65A7",
+   "name": "fn_01_6539",
+   "reason": "call",
+   "n_insns": 63,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6697",
+   "end": "66C6",
+   "name": "fn_01_6697",
+   "reason": "call",
+   "n_insns": 34,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "66DA",
+   "end": "66ED",
+   "name": "fn_01_66DA",
+   "reason": "call",
+   "n_insns": 10,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "66ED",
+   "end": "6737",
+   "name": "fn_01_66ED",
+   "reason": "call",
+   "n_insns": 41,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6737",
+   "end": "6799",
+   "name": "fn_01_6737",
+   "reason": "call",
+   "n_insns": 52,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6799",
+   "end": "68CA",
+   "name": "fn_01_6799",
+   "reason": "call",
+   "n_insns": 172,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "68CA",
+   "end": "68E2",
+   "name": "fn_01_68CA",
+   "reason": "call",
+   "n_insns": 14,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "68E2",
+   "end": "6AA8",
+   "name": "fn_01_68E2",
+   "reason": "call",
+   "n_insns": 265,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6AA8",
+   "end": "6B92",
+   "name": "fn_01_6AA8",
+   "reason": "call",
+   "n_insns": 138,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6B92",
+   "end": "6BD8",
+   "name": "fn_01_6B92",
+   "reason": "call",
+   "n_insns": 32,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6BD8",
+   "end": "6BEF",
+   "name": "fn_01_6BD8",
+   "reason": "call",
+   "n_insns": 16,
+   "bank_states": [
+    "1AB"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6BEF",
+   "end": "6C6A",
+   "name": "fn_01_6BEF",
+   "reason": "call",
+   "n_insns": 51,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6C6A",
+   "end": "6EC4",
+   "name": "fn_01_6C6A",
+   "reason": "call",
+   "n_insns": 28,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6C7F",
+   "end": "6C84",
+   "name": "fn_01_6C7F",
+   "reason": "call",
+   "n_insns": 23,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6C84",
+   "end": "6C85",
+   "name": "fn_01_6C84",
+   "reason": "call",
+   "n_insns": 1,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6C85",
+   "end": "6CC0",
+   "name": "fn_01_6C85",
+   "reason": "call",
+   "n_insns": 36,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6CC3",
+   "end": "6D1B",
+   "name": "fn_01_6CC3",
+   "reason": "call",
+   "n_insns": 46,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6D1B",
+   "end": "6D2A",
+   "name": "fn_01_6D1B",
+   "reason": "call",
+   "n_insns": 8,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6D2A",
+   "end": "6D7C",
+   "name": "fn_01_6D2A",
+   "reason": "call",
+   "n_insns": 33,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6D4B",
+   "end": "6D65",
+   "name": "fn_01_6D4B",
+   "reason": "call",
+   "n_insns": 15,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6DD1",
+   "end": "6DE4",
+   "name": "fn_01_6DD1",
+   "reason": "call",
+   "n_insns": 11,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6DE4",
+   "end": "6E06",
+   "name": "fn_01_6DE4",
+   "reason": "call",
+   "n_insns": 23,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6E06",
+   "end": "6E13",
+   "name": "fn_01_6E06",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6E13",
+   "end": "6E1E",
+   "name": "fn_01_6E13",
+   "reason": "call",
+   "n_insns": 7,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6E1E",
+   "end": "6FB8",
+   "name": "fn_01_6E1E",
+   "reason": "call",
+   "n_insns": 102,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6E70",
+   "end": "6EC4",
+   "name": "fn_01_6E70",
+   "reason": "call",
+   "n_insns": 45,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6F5C",
+   "end": "6F71",
+   "name": "fn_01_6F5C",
+   "reason": "call",
+   "n_insns": 11,
+   "bank_states": [
+    "1AB",
+    "1CD"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6F71",
+   "end": "6F86",
+   "name": "fn_01_6F71",
+   "reason": "call",
+   "n_insns": 11,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6F86",
+   "end": "6F9C",
+   "name": "fn_01_6F86",
+   "reason": "call",
+   "n_insns": 13,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6F9C",
+   "end": "6FB2",
+   "name": "fn_01_6F9C",
+   "reason": "call",
+   "n_insns": 16,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6FB8",
+   "end": "6FC4",
+   "name": "fn_01_6FB8",
+   "reason": "call",
+   "n_insns": 9,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "6FC4",
+   "end": "6FD5",
+   "name": "fn_01_6FC4",
+   "reason": "call",
+   "n_insns": 7,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7015",
+   "end": "7059",
+   "name": "fn_01_7015",
+   "reason": "call",
+   "n_insns": 26,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7059",
+   "end": "707C",
+   "name": "fn_01_7059",
+   "reason": "call",
+   "n_insns": 21,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "707C",
+   "end": "7085",
+   "name": "fn_01_707C",
+   "reason": "call",
+   "n_insns": 6,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "70D1",
+   "end": "739B",
+   "name": "fn_01_70D1",
+   "reason": "jumptable",
+   "n_insns": 44,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7127",
+   "end": "71E1",
+   "name": "fn_01_7127",
+   "reason": "jumptable",
+   "n_insns": 98,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7205",
+   "end": "723C",
+   "name": "fn_01_7205",
+   "reason": "jumptable",
+   "n_insns": 30,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7242",
+   "end": "72BC",
+   "name": "fn_01_7242",
+   "reason": "jumptable",
+   "n_insns": 53,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "72A0",
+   "end": "72A9",
+   "name": "fn_01_72A0",
+   "reason": "call",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "72C4",
+   "end": "739B",
+   "name": "fn_01_72C4",
+   "reason": "jumptable",
+   "n_insns": 43,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7317",
+   "end": "739B",
+   "name": "fn_01_7317",
+   "reason": "jumptable",
+   "n_insns": 63,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "73A3",
+   "end": "73A4",
+   "name": "fn_01_73A3",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "73A4",
+   "end": "73F5",
+   "name": "fn_01_73A4",
+   "reason": "jumptable",
+   "n_insns": 38,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "73FB",
+   "end": "7442",
+   "name": "fn_01_73FB",
+   "reason": "jumptable",
+   "n_insns": 38,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "744A",
+   "end": "7491",
+   "name": "fn_01_744A",
+   "reason": "jumptable",
+   "n_insns": 37,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "74A5",
+   "end": "7524",
+   "name": "fn_01_74A5",
+   "reason": "jumptable",
+   "n_insns": 65,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7530",
+   "end": "7531",
+   "name": "fn_01_7530",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7531",
+   "end": "759C",
+   "name": "fn_01_7531",
+   "reason": "call",
+   "n_insns": 61,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "759C",
+   "end": "7625",
+   "name": "fn_01_759C",
+   "reason": "call",
+   "n_insns": 65,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7625",
+   "end": "767D",
+   "name": "fn_01_7625",
+   "reason": "call",
+   "n_insns": 51,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "767D",
+   "end": "76F3",
+   "name": "fn_01_767D",
+   "reason": "call",
+   "n_insns": 62,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "76F3",
+   "end": "7730",
+   "name": "fn_01_76F3",
+   "reason": "call",
+   "n_insns": 36,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7778",
+   "end": "7799",
+   "name": "fn_01_7778",
+   "reason": "call",
+   "n_insns": 18,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7799",
+   "end": "7809",
+   "name": "fn_01_7799",
+   "reason": "call",
+   "n_insns": 110,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    2
+   ]
+  },
+  {
+   "bank": 1,
+   "addr": "7809",
+   "end": "781E",
+   "name": "fn_01_7809",
+   "reason": "call",
+   "n_insns": 8,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "781E",
+   "end": "7AF0",
+   "name": "fn_01_781E",
+   "reason": "call",
+   "n_insns": 307,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "786E",
+   "end": "788A",
+   "name": "fn_01_786E",
+   "reason": "call",
+   "n_insns": 26,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7896",
+   "end": "789B",
+   "name": "fn_01_7896",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "78B8",
+   "end": "78BE",
+   "name": "fn_01_78B8",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    2
+   ]
+  },
+  {
+   "bank": 1,
+   "addr": "7A60",
+   "end": "7A6B",
+   "name": "fn_01_7A60",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7AF0",
+   "end": "7B23",
+   "name": "fn_01_7AF0",
+   "reason": "call",
+   "n_insns": 30,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7B44",
+   "end": "7B50",
+   "name": "fn_01_7B44",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7B5E",
+   "end": "7B85",
+   "name": "fn_01_7B5E",
+   "reason": "call",
+   "n_insns": 19,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7B85",
+   "end": "7BAE",
+   "name": "fn_01_7B85",
+   "reason": "call",
+   "n_insns": 21,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7BAE",
+   "end": "7BB2",
+   "name": "fn_01_7BAE",
+   "reason": "call",
+   "n_insns": 2,
+   "bank_states": [
+    "123",
+    "1CD"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7BB2",
+   "end": "7BC4",
+   "name": "fn_01_7BB2",
+   "reason": "call",
+   "n_insns": 9,
+   "bank_states": [
+    "123",
+    "1CD"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7BC4",
+   "end": "7BE7",
+   "name": "fn_01_7BC4",
+   "reason": "call",
+   "n_insns": 26,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7BE7",
+   "end": "7C01",
+   "name": "fn_01_7BE7",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7C01",
+   "end": "7C8A",
+   "name": "fn_01_7C01",
+   "reason": "call",
+   "n_insns": 48,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7C3E",
+   "end": "7C8A",
+   "name": "fn_01_7C3E",
+   "reason": "call",
+   "n_insns": 40,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7C8A",
+   "end": "7C9F",
+   "name": "fn_01_7C8A",
+   "reason": "call",
+   "n_insns": 11,
+   "bank_states": [
+    "1AB",
+    "1CD"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7C9F",
+   "end": "7CEE",
+   "name": "fn_01_7C9F",
+   "reason": "call",
+   "n_insns": 49,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7CF8",
+   "end": "7D6C",
+   "name": "fn_01_7CF8",
+   "reason": "call",
+   "n_insns": 74,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7D9C",
+   "end": "7DB3",
+   "name": "fn_01_7D9C",
+   "reason": "call",
+   "n_insns": 23,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7DB3",
+   "end": "7DD5",
+   "name": "fn_01_7DB3",
+   "reason": "call",
+   "n_insns": 15,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7DD5",
+   "end": "7DF7",
+   "name": "fn_01_7DD5",
+   "reason": "call",
+   "n_insns": 15,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7DF7",
+   "end": "7E11",
+   "name": "fn_01_7DF7",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7E11",
+   "end": "7E2D",
+   "name": "fn_01_7E11",
+   "reason": "call",
+   "n_insns": 13,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7E2D",
+   "end": "7E47",
+   "name": "fn_01_7E2D",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "123",
+    "1AB"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7E47",
+   "end": "7E7F",
+   "name": "fn_01_7E47",
+   "reason": "call",
+   "n_insns": 37,
+   "bank_states": [
+    "123",
+    "1CD"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7E7F",
+   "end": "7EF6",
+   "name": "fn_01_7E7F",
+   "reason": "call",
+   "n_insns": 50,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7F0E",
+   "end": "7F11",
+   "name": "fn_01_7F0E",
+   "reason": "call",
+   "n_insns": 1,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 1,
+   "addr": "7F11",
+   "end": "7F62",
+   "name": "fn_01_7F11",
+   "reason": "call",
+   "n_insns": 42,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8000",
+   "end": "8017",
+   "name": "game_frame",
+   "reason": "call",
+   "n_insns": 10,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8037",
+   "end": "81A0",
+   "name": "fn_02_8037",
+   "reason": "jumptable",
+   "n_insns": 28,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8060",
+   "end": "81A0",
+   "name": "fn_02_8060",
+   "reason": "jumptable",
+   "n_insns": 13,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8073",
+   "end": "8099",
+   "name": "fn_02_8073",
+   "reason": "jumptable",
+   "n_insns": 14,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8082",
+   "end": "81A0",
+   "name": "fn_02_8082",
+   "reason": "call",
+   "n_insns": 7,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8099",
+   "end": "81A0",
+   "name": "fn_02_8099",
+   "reason": "jumptable",
+   "n_insns": 84,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "814B",
+   "end": "81C5",
+   "name": "fn_02_814B",
+   "reason": "jumptable",
+   "n_insns": 52,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "81C5",
+   "end": "8278",
+   "name": "fn_02_81C5",
+   "reason": "jumptable",
+   "n_insns": 86,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8278",
+   "end": "83A9",
+   "name": "fn_02_8278",
+   "reason": "jumptable",
+   "n_insns": 146,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "83A9",
+   "end": "84E1",
+   "name": "fn_02_83A9",
+   "reason": "jumptable",
+   "n_insns": 131,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "84E1",
+   "end": "8538",
+   "name": "fn_02_84E1",
+   "reason": "jumptable",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8538",
+   "end": "85D2",
+   "name": "fn_02_8538",
+   "reason": "jumptable",
+   "n_insns": 64,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "85D2",
+   "end": "8648",
+   "name": "fn_02_85D2",
+   "reason": "jumptable",
+   "n_insns": 48,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8648",
+   "end": "86C2",
+   "name": "fn_02_8648",
+   "reason": "jumptable",
+   "n_insns": 52,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "86C6",
+   "end": "8800",
+   "name": "fn_02_86C6",
+   "reason": "jumptable",
+   "n_insns": 133,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8800",
+   "end": "8806",
+   "name": "fn_02_8800",
+   "reason": "jumptable",
+   "n_insns": 2,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8806",
+   "end": "8933",
+   "name": "fn_02_8806",
+   "reason": "jumptable",
+   "n_insns": 134,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8933",
+   "end": "8A42",
+   "name": "fn_02_8933",
+   "reason": "jumptable",
+   "n_insns": 131,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8A42",
+   "end": "8A55",
+   "name": "fn_02_8A42",
+   "reason": "call",
+   "n_insns": 8,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8A55",
+   "end": "8A8D",
+   "name": "game_frame_post",
+   "reason": "push_ret",
+   "n_insns": 28,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8A8D",
+   "end": "8AB8",
+   "name": "fn_02_8A8D",
+   "reason": "call",
+   "n_insns": 20,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8AB8",
+   "end": "8AEC",
+   "name": "fn_02_8AB8",
+   "reason": "call",
+   "n_insns": 31,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8AEC",
+   "end": "8CFF",
+   "name": "fn_02_8AEC",
+   "reason": "call",
+   "n_insns": 254,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8B51",
+   "end": "8B55",
+   "name": "fn_02_8B51",
+   "reason": "call",
+   "n_insns": 1,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8B55",
+   "end": "8B5C",
+   "name": "fn_02_8B55",
+   "reason": "call",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "8CFF",
+   "end": "8D09",
+   "name": "fn_02_8CFF",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "91AD",
+   "end": "91BC",
+   "name": "fn_02_91AD",
+   "reason": "call",
+   "n_insns": 6,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "91C4",
+   "end": "91E2",
+   "name": "fn_02_91C4",
+   "reason": "jumptable",
+   "n_insns": 19,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "91E2",
+   "end": "91F6",
+   "name": "fn_02_91E2",
+   "reason": "jumptable",
+   "n_insns": 13,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "91F6",
+   "end": "91F7",
+   "name": "fn_02_91F6",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "91F7",
+   "end": "9201",
+   "name": "fn_02_91F7",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9201",
+   "end": "9215",
+   "name": "fn_02_9201",
+   "reason": "call",
+   "n_insns": 10,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9215",
+   "end": "921B",
+   "name": "fn_02_9215",
+   "reason": "call",
+   "n_insns": 13,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    0
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "921B",
+   "end": "929F",
+   "name": "fn_02_921B",
+   "reason": "call",
+   "n_insns": 71,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "929F",
+   "end": "92EC",
+   "name": "fn_02_929F",
+   "reason": "call",
+   "n_insns": 41,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "92EC",
+   "end": "9325",
+   "name": "fn_02_92EC",
+   "reason": "call",
+   "n_insns": 30,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    1
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "9325",
+   "end": "9346",
+   "name": "fn_02_9325",
+   "reason": "call",
+   "n_insns": 17,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9346",
+   "end": "935F",
+   "name": "fn_02_9346",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9367",
+   "end": "93C5",
+   "name": "fn_02_9367",
+   "reason": "call",
+   "n_insns": 58,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "93C5",
+   "end": "93E3",
+   "name": "fn_02_93C5",
+   "reason": "call",
+   "n_insns": 10,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "93E3",
+   "end": "93E7",
+   "name": "fn_02_93E3",
+   "reason": "call",
+   "n_insns": 2,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "93E7",
+   "end": "93FB",
+   "name": "fn_02_93E7",
+   "reason": "call",
+   "n_insns": 19,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    0
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "93FB",
+   "end": "9417",
+   "name": "fn_02_93FB",
+   "reason": "call",
+   "n_insns": 6,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9409",
+   "end": "9417",
+   "name": "fn_02_9409",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9417",
+   "end": "9431",
+   "name": "fn_02_9417",
+   "reason": "call",
+   "n_insns": 17,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9431",
+   "end": "9440",
+   "name": "fn_02_9431",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9440",
+   "end": "9453",
+   "name": "fn_02_9440",
+   "reason": "call",
+   "n_insns": 10,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9453",
+   "end": "9469",
+   "name": "fn_02_9453",
+   "reason": "call",
+   "n_insns": 10,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9469",
+   "end": "9485",
+   "name": "fn_02_9469",
+   "reason": "call",
+   "n_insns": 13,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9471",
+   "end": "947B",
+   "name": "fn_02_9471",
+   "reason": "call",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "947B",
+   "end": "9485",
+   "name": "fn_02_947B",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9485",
+   "end": "9493",
+   "name": "fn_02_9485",
+   "reason": "call",
+   "n_insns": 7,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9493",
+   "end": "94A0",
+   "name": "fn_02_9493",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "94AA",
+   "end": "9505",
+   "name": "fn_02_94AA",
+   "reason": "call",
+   "n_insns": 48,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9505",
+   "end": "9522",
+   "name": "fn_02_9505",
+   "reason": "call",
+   "n_insns": 14,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9522",
+   "end": "9634",
+   "name": "fn_02_9522",
+   "reason": "call",
+   "n_insns": 152,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9634",
+   "end": "965F",
+   "name": "fn_02_9634",
+   "reason": "call",
+   "n_insns": 24,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "966B",
+   "end": "9689",
+   "name": "fn_02_966B",
+   "reason": "call",
+   "n_insns": 66,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    0
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "9689",
+   "end": "9693",
+   "name": "fn_02_9689",
+   "reason": "call",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "96C3",
+   "end": "96C4",
+   "name": "fn_02_96C3",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "96C4",
+   "end": "96F9",
+   "name": "fn_02_96C4",
+   "reason": "jumptable",
+   "n_insns": 38,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    0
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "96C9",
+   "end": "96D2",
+   "name": "fn_02_96C9",
+   "reason": "jumptable",
+   "n_insns": 38,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    0
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "96D2",
+   "end": "96F9",
+   "name": "fn_02_96D2",
+   "reason": "jumptable",
+   "n_insns": 40,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    0
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "96D7",
+   "end": "96F9",
+   "name": "fn_02_96D7",
+   "reason": "jumptable",
+   "n_insns": 39,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    0
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "96DF",
+   "end": "96E5",
+   "name": "fn_02_96DF",
+   "reason": "jumptable",
+   "n_insns": 2,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "96E5",
+   "end": "96EB",
+   "name": "fn_02_96E5",
+   "reason": "jumptable",
+   "n_insns": 37,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    0
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "96EB",
+   "end": "96F9",
+   "name": "fn_02_96EB",
+   "reason": "jumptable",
+   "n_insns": 39,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    0
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "96F0",
+   "end": "96F9",
+   "name": "fn_02_96F0",
+   "reason": "jumptable",
+   "n_insns": 38,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    0
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "96F9",
+   "end": "96FF",
+   "name": "fn_02_96F9",
+   "reason": "call",
+   "n_insns": 2,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9737",
+   "end": "979D",
+   "name": "fn_02_9737",
+   "reason": "jumptable",
+   "n_insns": 47,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "979D",
+   "end": "97FF",
+   "name": "fn_02_979D",
+   "reason": "jumptable",
+   "n_insns": 46,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9809",
+   "end": "9896",
+   "name": "fn_02_9809",
+   "reason": "jumptable",
+   "n_insns": 64,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "98B0",
+   "end": "9953",
+   "name": "fn_02_98B0",
+   "reason": "jumptable",
+   "n_insns": 77,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9961",
+   "end": "99E0",
+   "name": "fn_02_9961",
+   "reason": "jumptable",
+   "n_insns": 56,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "99E0",
+   "end": "9A1D",
+   "name": "fn_02_99E0",
+   "reason": "jumptable",
+   "n_insns": 25,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9A1D",
+   "end": "9A63",
+   "name": "fn_02_9A1D",
+   "reason": "call",
+   "n_insns": 32,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9A63",
+   "end": "9AD1",
+   "name": "fn_02_9A63",
+   "reason": "jumptable",
+   "n_insns": 51,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9ADB",
+   "end": "9B74",
+   "name": "fn_02_9ADB",
+   "reason": "jumptable",
+   "n_insns": 69,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9B74",
+   "end": "9BF2",
+   "name": "fn_02_9B74",
+   "reason": "jumptable",
+   "n_insns": 59,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9BF2",
+   "end": "9C74",
+   "name": "fn_02_9BF2",
+   "reason": "jumptable",
+   "n_insns": 66,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9C80",
+   "end": "9D4A",
+   "name": "fn_02_9C80",
+   "reason": "jumptable",
+   "n_insns": 99,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9D58",
+   "end": "9D69",
+   "name": "fn_02_9D58",
+   "reason": "jumptable",
+   "n_insns": 9,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9D69",
+   "end": "9DBA",
+   "name": "fn_02_9D69",
+   "reason": "jumptable",
+   "n_insns": 38,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9DBA",
+   "end": "9E1E",
+   "name": "fn_02_9DBA",
+   "reason": "jumptable",
+   "n_insns": 149,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    3
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "9E1E",
+   "end": "9EAD",
+   "name": "fn_02_9E1E",
+   "reason": "jumptable",
+   "n_insns": 167,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    3
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "9EAD",
+   "end": "9F80",
+   "name": "fn_02_9EAD",
+   "reason": "jumptable",
+   "n_insns": 83,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9ECF",
+   "end": "9EEB",
+   "name": "fn_02_9ECF",
+   "reason": "call",
+   "n_insns": 89,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    0
+   ]
+  },
+  {
+   "bank": 2,
+   "addr": "9F80",
+   "end": "9FC9",
+   "name": "fn_02_9F80",
+   "reason": "jumptable",
+   "n_insns": 34,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 2,
+   "addr": "9FC9",
+   "end": "A001",
+   "name": "fn_02_9FC9",
+   "reason": "jumptable",
+   "n_insns": 36,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    3
+   ]
+  },
+  {
+   "bank": 3,
+   "addr": "A019",
+   "end": "A03B",
+   "name": "fn_03_A019",
+   "reason": "jumptable",
+   "n_insns": 15,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A03B",
+   "end": "A083",
+   "name": "fn_03_A03B",
+   "reason": "jumptable",
+   "n_insns": 33,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A083",
+   "end": "A08A",
+   "name": "fn_03_A083",
+   "reason": "jumptable",
+   "n_insns": 3,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A08A",
+   "end": "A093",
+   "name": "fn_03_A08A",
+   "reason": "jumptable",
+   "n_insns": 3,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A099",
+   "end": "A0C2",
+   "name": "fn_03_A099",
+   "reason": "jumptable",
+   "n_insns": 19,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A0C2",
+   "end": "A16A",
+   "name": "fn_03_A0C2",
+   "reason": "jumptable",
+   "n_insns": 28,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A0DA",
+   "end": "A147",
+   "name": "fn_03_A0DA",
+   "reason": "call",
+   "n_insns": 64,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A16A",
+   "end": "A183",
+   "name": "fn_03_A16A",
+   "reason": "jumptable",
+   "n_insns": 14,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A18F",
+   "end": "A198",
+   "name": "fn_03_A18F",
+   "reason": "jumptable",
+   "n_insns": 3,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A19E",
+   "end": "A1BF",
+   "name": "fn_03_A19E",
+   "reason": "jumptable",
+   "n_insns": 18,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A1BF",
+   "end": "A1EE",
+   "name": "fn_03_A1BF",
+   "reason": "jumptable",
+   "n_insns": 18,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A1C9",
+   "end": "A1D1",
+   "name": "fn_03_A1C9",
+   "reason": "call",
+   "n_insns": 3,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A1EE",
+   "end": "A211",
+   "name": "fn_03_A1EE",
+   "reason": "jumptable",
+   "n_insns": 14,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A1F7",
+   "end": "A1FF",
+   "name": "fn_03_A1F7",
+   "reason": "call",
+   "n_insns": 3,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A211",
+   "end": "A21B",
+   "name": "fn_03_A211",
+   "reason": "jumptable",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A227",
+   "end": "A25A",
+   "name": "fn_03_A227",
+   "reason": "jumptable",
+   "n_insns": 27,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A25A",
+   "end": "A27A",
+   "name": "fn_03_A25A",
+   "reason": "jumptable",
+   "n_insns": 15,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A27A",
+   "end": "A299",
+   "name": "fn_03_A27A",
+   "reason": "jumptable",
+   "n_insns": 48,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    2
+   ]
+  },
+  {
+   "bank": 3,
+   "addr": "A299",
+   "end": "A2CF",
+   "name": "fn_03_A299",
+   "reason": "jumptable",
+   "n_insns": 27,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A2CF",
+   "end": "A383",
+   "name": "fn_03_A2CF",
+   "reason": "jumptable",
+   "n_insns": 82,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A383",
+   "end": "A39A",
+   "name": "fn_03_A383",
+   "reason": "jumptable",
+   "n_insns": 11,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A5BE",
+   "end": "A5C8",
+   "name": "fn_03_A5BE",
+   "reason": "jumptable",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A5D0",
+   "end": "A623",
+   "name": "fn_03_A5D0",
+   "reason": "jumptable",
+   "n_insns": 41,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A633",
+   "end": "A669",
+   "name": "fn_03_A633",
+   "reason": "jumptable",
+   "n_insns": 28,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A669",
+   "end": "A6CB",
+   "name": "fn_03_A669",
+   "reason": "jumptable",
+   "n_insns": 102,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    0
+   ]
+  },
+  {
+   "bank": 3,
+   "addr": "A6CB",
+   "end": "A6FD",
+   "name": "fn_03_A6CB",
+   "reason": "jumptable",
+   "n_insns": 27,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A6FD",
+   "end": "A7B3",
+   "name": "fn_03_A6FD",
+   "reason": "jumptable",
+   "n_insns": 95,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A7B3",
+   "end": "A7C8",
+   "name": "fn_03_A7B3",
+   "reason": "jumptable",
+   "n_insns": 72,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A7C8",
+   "end": "A7D2",
+   "name": "fn_03_A7C8",
+   "reason": "jumptable",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A7D8",
+   "end": "A80A",
+   "name": "fn_03_A7D8",
+   "reason": "jumptable",
+   "n_insns": 27,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A80A",
+   "end": "A819",
+   "name": "fn_03_A80A",
+   "reason": "jumptable",
+   "n_insns": 8,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A819",
+   "end": "A84B",
+   "name": "fn_03_A819",
+   "reason": "jumptable",
+   "n_insns": 26,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A84B",
+   "end": "A87A",
+   "name": "fn_03_A84B",
+   "reason": "call",
+   "n_insns": 25,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A87A",
+   "end": "A8DB",
+   "name": "fn_03_A87A",
+   "reason": "call",
+   "n_insns": 58,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A8DB",
+   "end": "A8F5",
+   "name": "fn_03_A8DB",
+   "reason": "call",
+   "n_insns": 14,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A8F5",
+   "end": "A91D",
+   "name": "fn_03_A8F5",
+   "reason": "call",
+   "n_insns": 24,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A985",
+   "end": "A98B",
+   "name": "fn_03_A985",
+   "reason": "call",
+   "n_insns": 2,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A9C3",
+   "end": "A9D7",
+   "name": "fn_03_A9C3",
+   "reason": "jumptable",
+   "n_insns": 11,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "A9D7",
+   "end": "A9F7",
+   "name": "fn_03_A9D7",
+   "reason": "jumptable",
+   "n_insns": 17,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AA0B",
+   "end": "AA17",
+   "name": "fn_03_AA0B",
+   "reason": "jumptable",
+   "n_insns": 18,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AA3F",
+   "end": "AA49",
+   "name": "fn_03_AA3F",
+   "reason": "jumptable",
+   "n_insns": 14,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AA49",
+   "end": "AA51",
+   "name": "fn_03_AA49",
+   "reason": "jumptable",
+   "n_insns": 12,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AA51",
+   "end": "AA61",
+   "name": "fn_03_AA51",
+   "reason": "jumptable",
+   "n_insns": 8,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AA61",
+   "end": "AA6C",
+   "name": "fn_03_AA61",
+   "reason": "jumptable",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AA6C",
+   "end": "AA75",
+   "name": "fn_03_AA6C",
+   "reason": "jumptable",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AA75",
+   "end": "AA80",
+   "name": "fn_03_AA75",
+   "reason": "jumptable",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AA80",
+   "end": "AA8A",
+   "name": "fn_03_AA80",
+   "reason": "call",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AA90",
+   "end": "AD88",
+   "name": "fn_03_AA90",
+   "reason": "jumptable",
+   "n_insns": 124,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AB5B",
+   "end": "AD0B",
+   "name": "fn_03_AB5B",
+   "reason": "jumptable",
+   "n_insns": 132,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AC41",
+   "end": "AD0B",
+   "name": "fn_03_AC41",
+   "reason": "jumptable",
+   "n_insns": 85,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "ACAF",
+   "end": "ACB5",
+   "name": "fn_03_ACAF",
+   "reason": "call",
+   "n_insns": 2,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "ACB5",
+   "end": "ACD6",
+   "name": "fn_03_ACB5",
+   "reason": "call",
+   "n_insns": 15,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "ACD6",
+   "end": "ACE6",
+   "name": "fn_03_ACD6",
+   "reason": "call",
+   "n_insns": 9,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AD0B",
+   "end": "AD14",
+   "name": "fn_03_AD0B",
+   "reason": "call",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AD14",
+   "end": "AD2F",
+   "name": "fn_03_AD14",
+   "reason": "call",
+   "n_insns": 14,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AD2F",
+   "end": "AD4C",
+   "name": "fn_03_AD2F",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AD4C",
+   "end": "AD58",
+   "name": "fn_03_AD4C",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AE0F",
+   "end": "AE1B",
+   "name": "fn_03_AE0F",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AE23",
+   "end": "AE3A",
+   "name": "fn_03_AE23",
+   "reason": "call",
+   "n_insns": 9,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AE6A",
+   "end": "AF4B",
+   "name": "fn_03_AE6A",
+   "reason": "call",
+   "n_insns": 127,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AF82",
+   "end": "AFAF",
+   "name": "fn_03_AF82",
+   "reason": "call",
+   "n_insns": 25,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AFAF",
+   "end": "AFB7",
+   "name": "fn_03_AFAF",
+   "reason": "call",
+   "n_insns": 3,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "AFBD",
+   "end": "AFD4",
+   "name": "fn_03_AFBD",
+   "reason": "jumptable",
+   "n_insns": 36,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    1
+   ]
+  },
+  {
+   "bank": 3,
+   "addr": "AFD4",
+   "end": "B0AF",
+   "name": "fn_03_AFD4",
+   "reason": "jumptable",
+   "n_insns": 80,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B0AF",
+   "end": "B0CB",
+   "name": "fn_03_B0AF",
+   "reason": "jumptable",
+   "n_insns": 14,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B12B",
+   "end": "B165",
+   "name": "fn_03_B12B",
+   "reason": "call",
+   "n_insns": 36,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B165",
+   "end": "B174",
+   "name": "fn_03_B165",
+   "reason": "call",
+   "n_insns": 8,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B184",
+   "end": "B18A",
+   "name": "fn_03_B184",
+   "reason": "call",
+   "n_insns": 2,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B194",
+   "end": "B195",
+   "name": "fn_03_B194",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B195",
+   "end": "B212",
+   "name": "fn_03_B195",
+   "reason": "jumptable",
+   "n_insns": 61,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B236",
+   "end": "B260",
+   "name": "fn_03_B236",
+   "reason": "jumptable",
+   "n_insns": 34,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B260",
+   "end": "B28A",
+   "name": "fn_03_B260",
+   "reason": "jumptable",
+   "n_insns": 34,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B28A",
+   "end": "B2C2",
+   "name": "fn_03_B28A",
+   "reason": "jumptable",
+   "n_insns": 42,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B2C2",
+   "end": "B2D9",
+   "name": "fn_03_B2C2",
+   "reason": "call",
+   "n_insns": 11,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B2D9",
+   "end": "B30B",
+   "name": "fn_03_B2D9",
+   "reason": "call",
+   "n_insns": 28,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B313",
+   "end": "B31E",
+   "name": "fn_03_B313",
+   "reason": "jumptable",
+   "n_insns": 4,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B31E",
+   "end": "B331",
+   "name": "fn_03_B31E",
+   "reason": "jumptable",
+   "n_insns": 10,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B331",
+   "end": "B35E",
+   "name": "fn_03_B331",
+   "reason": "jumptable",
+   "n_insns": 17,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B35E",
+   "end": "B36B",
+   "name": "fn_03_B35E",
+   "reason": "jumptable",
+   "n_insns": 9,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B36B",
+   "end": "BFC0",
+   "name": "fn_03_B36B",
+   "reason": "call",
+   "n_insns": 38,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B3A0",
+   "end": "B3E4",
+   "name": "fn_03_B3A0",
+   "reason": "call",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B3E4",
+   "end": "B48D",
+   "name": "fn_03_B3E4",
+   "reason": "call",
+   "n_insns": 85,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B4EB",
+   "end": "B52E",
+   "name": "fn_03_B4EB",
+   "reason": "call",
+   "n_insns": 36,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B52E",
+   "end": "B534",
+   "name": "fn_03_B52E",
+   "reason": "call",
+   "n_insns": 2,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B53A",
+   "end": "B558",
+   "name": "fn_03_B53A",
+   "reason": "jumptable",
+   "n_insns": 14,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B558",
+   "end": "B559",
+   "name": "fn_03_B558",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B559",
+   "end": "B5AC",
+   "name": "fn_03_B559",
+   "reason": "jumptable",
+   "n_insns": 41,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B5AC",
+   "end": "B5C1",
+   "name": "fn_03_B5AC",
+   "reason": "call",
+   "n_insns": 10,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B5E1",
+   "end": "B635",
+   "name": "fn_03_B5E1",
+   "reason": "call",
+   "n_insns": 38,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    1
+   ]
+  },
+  {
+   "bank": 3,
+   "addr": "B63F",
+   "end": "B645",
+   "name": "fn_03_B63F",
+   "reason": "call",
+   "n_insns": 2,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B64F",
+   "end": "B65F",
+   "name": "fn_03_B64F",
+   "reason": "jumptable",
+   "n_insns": 7,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B65F",
+   "end": "B684",
+   "name": "fn_03_B65F",
+   "reason": "jumptable",
+   "n_insns": 16,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B684",
+   "end": "B68E",
+   "name": "fn_03_B684",
+   "reason": "jumptable",
+   "n_insns": 6,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B68E",
+   "end": "B6DF",
+   "name": "fn_03_B68E",
+   "reason": "jumptable",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B6DF",
+   "end": "B6E9",
+   "name": "fn_03_B6DF",
+   "reason": "jumptable",
+   "n_insns": 6,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B6F8",
+   "end": "B79B",
+   "name": "fn_03_B6F8",
+   "reason": "call",
+   "n_insns": 85,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B8AB",
+   "end": "B8DD",
+   "name": "fn_03_B8AB",
+   "reason": "call",
+   "n_insns": 24,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B8DD",
+   "end": "B94A",
+   "name": "fn_03_B8DD",
+   "reason": "call",
+   "n_insns": 40,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "B94A",
+   "end": "BA2F",
+   "name": "fn_03_B94A",
+   "reason": "call",
+   "n_insns": 120,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BA2F",
+   "end": "BAA3",
+   "name": "fn_03_BA2F",
+   "reason": "call",
+   "n_insns": 96,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    1
+   ]
+  },
+  {
+   "bank": 3,
+   "addr": "BAA3",
+   "end": "BAAD",
+   "name": "fn_03_BAA3",
+   "reason": "call",
+   "n_insns": 89,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": [
+    1
+   ]
+  },
+  {
+   "bank": 3,
+   "addr": "BACE",
+   "end": "BB2B",
+   "name": "fn_03_BACE",
+   "reason": "call",
+   "n_insns": 47,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BB2B",
+   "end": "BB75",
+   "name": "fn_03_BB2B",
+   "reason": "call",
+   "n_insns": 36,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BB75",
+   "end": "BBBD",
+   "name": "fn_03_BB75",
+   "reason": "call",
+   "n_insns": 37,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BBBD",
+   "end": "BBD2",
+   "name": "fn_03_BBBD",
+   "reason": "call",
+   "n_insns": 10,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BBD6",
+   "end": "BC1B",
+   "name": "fn_03_BBD6",
+   "reason": "call",
+   "n_insns": 38,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BC1B",
+   "end": "BC49",
+   "name": "fn_03_BC1B",
+   "reason": "call",
+   "n_insns": 32,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BC49",
+   "end": "BCA0",
+   "name": "fn_03_BC49",
+   "reason": "call",
+   "n_insns": 55,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BCA0",
+   "end": "BD53",
+   "name": "fn_03_BCA0",
+   "reason": "call",
+   "n_insns": 83,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BD53",
+   "end": "BD8A",
+   "name": "fn_03_BD53",
+   "reason": "call",
+   "n_insns": 29,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BD8A",
+   "end": "BDCA",
+   "name": "fn_03_BD8A",
+   "reason": "call",
+   "n_insns": 39,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BDCA",
+   "end": "BE00",
+   "name": "fn_03_BDCA",
+   "reason": "call",
+   "n_insns": 36,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BE00",
+   "end": "BE3A",
+   "name": "fn_03_BE00",
+   "reason": "call",
+   "n_insns": 26,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BE41",
+   "end": "BE4D",
+   "name": "fn_03_BE41",
+   "reason": "call",
+   "n_insns": 6,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BE7D",
+   "end": "BEA6",
+   "name": "fn_03_BE7D",
+   "reason": "jumptable",
+   "n_insns": 22,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BEA6",
+   "end": "BF2B",
+   "name": "fn_03_BEA6",
+   "reason": "jumptable",
+   "n_insns": 27,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BEC0",
+   "end": "BEEC",
+   "name": "fn_03_BEC0",
+   "reason": "jumptable",
+   "n_insns": 36,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BEEC",
+   "end": "BF2B",
+   "name": "fn_03_BEEC",
+   "reason": "jumptable",
+   "n_insns": 35,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BF18",
+   "end": "BF2B",
+   "name": "fn_03_BF18",
+   "reason": "jumptable",
+   "n_insns": 33,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BF2B",
+   "end": "BF2C",
+   "name": "fn_03_BF2B",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BF32",
+   "end": "BF72",
+   "name": "fn_03_BF32",
+   "reason": "call",
+   "n_insns": 30,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 3,
+   "addr": "BF72",
+   "end": "BFC0",
+   "name": "fn_03_BF72",
+   "reason": "call",
+   "n_insns": 41,
+   "bank_states": [
+    "123"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "A83F",
+   "end": "A89F",
+   "name": "fn_09_A83F",
+   "reason": "call",
+   "n_insns": 59,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "A89F",
+   "end": "A8D1",
+   "name": "fn_09_A89F",
+   "reason": "call",
+   "n_insns": 36,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "A92B",
+   "end": "A94D",
+   "name": "fn_09_A92B",
+   "reason": "call",
+   "n_insns": 15,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "A94D",
+   "end": "A966",
+   "name": "fn_09_A94D",
+   "reason": "call",
+   "n_insns": 11,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "A966",
+   "end": "A97F",
+   "name": "fn_09_A966",
+   "reason": "call",
+   "n_insns": 10,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "A97F",
+   "end": "A98A",
+   "name": "fn_09_A97F",
+   "reason": "call",
+   "n_insns": 14,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "A9AA",
+   "end": "A9E9",
+   "name": "fn_09_A9AA",
+   "reason": "call",
+   "n_insns": 25,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "A9E9",
+   "end": "A9F8",
+   "name": "fn_09_A9E9",
+   "reason": "call",
+   "n_insns": 5,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "A9F8",
+   "end": "AA18",
+   "name": "fn_09_A9F8",
+   "reason": "call",
+   "n_insns": 23,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AA18",
+   "end": "AA71",
+   "name": "fn_09_AA18",
+   "reason": "call",
+   "n_insns": 42,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AA71",
+   "end": "AA78",
+   "name": "fn_09_AA71",
+   "reason": "call",
+   "n_insns": 3,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AA78",
+   "end": "AA7F",
+   "name": "fn_09_AA78",
+   "reason": "call",
+   "n_insns": 3,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AA7F",
+   "end": "AA86",
+   "name": "fn_09_AA7F",
+   "reason": "call",
+   "n_insns": 3,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AA86",
+   "end": "AAAD",
+   "name": "fn_09_AA86",
+   "reason": "call",
+   "n_insns": 24,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AAAD",
+   "end": "AAC9",
+   "name": "fn_09_AAAD",
+   "reason": "call",
+   "n_insns": 17,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AAC9",
+   "end": "AB15",
+   "name": "fn_09_AAC9",
+   "reason": "jumptable",
+   "n_insns": 37,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AB1E",
+   "end": "AB9E",
+   "name": "fn_09_AB1E",
+   "reason": "call",
+   "n_insns": 84,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AB9E",
+   "end": "ABB4",
+   "name": "fn_09_AB9E",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "ABC3",
+   "end": "ABDD",
+   "name": "fn_09_ABC3",
+   "reason": "call",
+   "n_insns": 11,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "ABF5",
+   "end": "AC1E",
+   "name": "fn_09_ABF5",
+   "reason": "call",
+   "n_insns": 23,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AC1E",
+   "end": "AC52",
+   "name": "fn_09_AC1E",
+   "reason": "call",
+   "n_insns": 22,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AC52",
+   "end": "AC75",
+   "name": "fn_09_AC52",
+   "reason": "call",
+   "n_insns": 22,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AC75",
+   "end": "ACE3",
+   "name": "fn_09_AC75",
+   "reason": "call",
+   "n_insns": 71,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "ACE3",
+   "end": "ACF8",
+   "name": "fn_09_ACE3",
+   "reason": "call",
+   "n_insns": 15,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "ACF8",
+   "end": "AD0E",
+   "name": "fn_09_ACF8",
+   "reason": "call",
+   "n_insns": 14,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AD0E",
+   "end": "AD27",
+   "name": "fn_09_AD0E",
+   "reason": "call",
+   "n_insns": 23,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "AD27",
+   "end": "AD77",
+   "name": "fn_09_AD27",
+   "reason": "call",
+   "n_insns": 52,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B581",
+   "end": "B59C",
+   "name": "fn_09_B581",
+   "reason": "jumptable",
+   "n_insns": 13,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B5AD",
+   "end": "B60A",
+   "name": "fn_09_B5AD",
+   "reason": "jumptable",
+   "n_insns": 40,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B60A",
+   "end": "B60B",
+   "name": "fn_09_B60A",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B60B",
+   "end": "B60C",
+   "name": "fn_09_B60B",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B60C",
+   "end": "B60D",
+   "name": "fn_09_B60C",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B60D",
+   "end": "B60E",
+   "name": "fn_09_B60D",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B60E",
+   "end": "B60F",
+   "name": "fn_09_B60E",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B60F",
+   "end": "B610",
+   "name": "fn_09_B60F",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B610",
+   "end": "B616",
+   "name": "fn_09_B610",
+   "reason": "jumptable",
+   "n_insns": 3,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B616",
+   "end": "B6C4",
+   "name": "fn_09_B616",
+   "reason": "call",
+   "n_insns": 89,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B6C8",
+   "end": "B6DC",
+   "name": "fn_09_B6C8",
+   "reason": "jumptable",
+   "n_insns": 8,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B6DC",
+   "end": "B6F4",
+   "name": "fn_09_B6DC",
+   "reason": "call",
+   "n_insns": 12,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B6F4",
+   "end": "B704",
+   "name": "fn_09_B6F4",
+   "reason": "jumptable",
+   "n_insns": 9,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B71B",
+   "end": "B7CD",
+   "name": "fn_09_B71B",
+   "reason": "jumptable",
+   "n_insns": 87,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B873",
+   "end": "B89F",
+   "name": "fn_09_B873",
+   "reason": "jumptable",
+   "n_insns": 21,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B8AE",
+   "end": "B909",
+   "name": "fn_09_B8AE",
+   "reason": "jumptable",
+   "n_insns": 39,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B909",
+   "end": "B90A",
+   "name": "fn_09_B909",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B90A",
+   "end": "B90B",
+   "name": "fn_09_B90A",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B90B",
+   "end": "B9A7",
+   "name": "fn_09_B90B",
+   "reason": "jumptable",
+   "n_insns": 89,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "B9C0",
+   "end": "BA80",
+   "name": "fn_09_B9C0",
+   "reason": "jumptable",
+   "n_insns": 86,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BAE0",
+   "end": "BB05",
+   "name": "fn_09_BAE0",
+   "reason": "jumptable",
+   "n_insns": 22,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BB1E",
+   "end": "BB5B",
+   "name": "fn_09_BB1E",
+   "reason": "jumptable",
+   "n_insns": 30,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BB9B",
+   "end": "BBA1",
+   "name": "fn_09_BB9B",
+   "reason": "jumptable",
+   "n_insns": 3,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BBA1",
+   "end": "BC3C",
+   "name": "fn_09_BBA1",
+   "reason": "call",
+   "n_insns": 76,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BC3C",
+   "end": "BCAF",
+   "name": "fn_09_BC3C",
+   "reason": "jumptable",
+   "n_insns": 49,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BCBF",
+   "end": "BCEC",
+   "name": "fn_09_BCBF",
+   "reason": "jumptable",
+   "n_insns": 21,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BCFB",
+   "end": "BD0F",
+   "name": "fn_09_BCFB",
+   "reason": "jumptable",
+   "n_insns": 9,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BD0F",
+   "end": "BD24",
+   "name": "fn_09_BD0F",
+   "reason": "jumptable",
+   "n_insns": 11,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BD33",
+   "end": "BE01",
+   "name": "fn_09_BD33",
+   "reason": "jumptable",
+   "n_insns": 89,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BE01",
+   "end": "BE3A",
+   "name": "fn_09_BE01",
+   "reason": "jumptable",
+   "n_insns": 28,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BE51",
+   "end": "BE52",
+   "name": "fn_09_BE51",
+   "reason": "jumptable",
+   "n_insns": 1,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BE52",
+   "end": "BE7E",
+   "name": "fn_09_BE52",
+   "reason": "jumptable",
+   "n_insns": 15,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 9,
+   "addr": "BE7E",
+   "end": "BEBF",
+   "name": "fn_09_BE7E",
+   "reason": "jumptable",
+   "n_insns": 29,
+   "bank_states": [
+    "789"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "8000",
+   "end": "800B",
+   "name": "fn_14_8000",
+   "reason": "call",
+   "n_insns": 6,
+   "bank_states": [
+    "1EF",
+    "7EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "8049",
+   "end": "8072",
+   "name": "fn_14_8049",
+   "reason": "call",
+   "n_insns": 22,
+   "bank_states": [
+    "1EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "8072",
+   "end": "807B",
+   "name": "fn_14_8072",
+   "reason": "call",
+   "n_insns": 4,
+   "bank_states": [
+    "1EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "807B",
+   "end": "807F",
+   "name": "fn_14_807B",
+   "reason": "call",
+   "n_insns": 4,
+   "bank_states": [
+    "1EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "807F",
+   "end": "8082",
+   "name": "fn_14_807F",
+   "reason": "call",
+   "n_insns": 3,
+   "bank_states": [
+    "1EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "8082",
+   "end": "80D2",
+   "name": "sound_driver_tick",
+   "reason": "call",
+   "n_insns": 39,
+   "bank_states": [
+    "1EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "80D2",
+   "end": "834E",
+   "name": "fn_14_80D2",
+   "reason": "call",
+   "n_insns": 281,
+   "bank_states": [
+    "1EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "817D",
+   "end": "81AE",
+   "name": "fn_14_817D",
+   "reason": "call",
+   "n_insns": 24,
+   "bank_states": [
+    "1EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "81BA",
+   "end": "81CF",
+   "name": "fn_14_81BA",
+   "reason": "call",
+   "n_insns": 15,
+   "bank_states": [
+    "1EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "81CF",
+   "end": "81EB",
+   "name": "fn_14_81CF",
+   "reason": "call",
+   "n_insns": 15,
+   "bank_states": [
+    "1EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "82E4",
+   "end": "82FF",
+   "name": "fn_14_82E4",
+   "reason": "call",
+   "n_insns": 19,
+   "bank_states": [
+    "1EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "82FF",
+   "end": "8322",
+   "name": "fn_14_82FF",
+   "reason": "call",
+   "n_insns": 21,
+   "bank_states": [
+    "1EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "8322",
+   "end": "832A",
+   "name": "fn_14_8322",
+   "reason": "call",
+   "n_insns": 4,
+   "bank_states": [
+    "1EF"
+   ],
+   "cross_bank_body": []
+  },
+  {
+   "bank": 14,
+   "addr": "86BA",
+   "end": "873A",
+   "name": "fn_14_86BA",
+   "reason": "call",
+   "n_insns": 86,
+   "bank_states": [
+    "1EF",
+    "7EF"
+   ],
+   "cross_bank_body": []
+  }
+ ]
+}
