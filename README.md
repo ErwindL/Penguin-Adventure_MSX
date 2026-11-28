@@ -2,18 +2,37 @@
 
 Bring your own ROM: `Penguin Adventure (1986)(Konami)(JP)[RC-743].rom` (ASCII8 dump, SHA-1 fa6c059e14092d023b1f9f2df28e482f966287db). The ROM is not part of this repository.
 
-Status: phase 2b — the game runs on statically recompiled C code (Z80→C), verified per frame against the built-in interpreter.
+Status: playable on Linux and Windows. The game runs on statically recompiled C code (Z80→C), verified per frame against the built-in interpreter (82.8% of the code covered by lockstep tests).
 
 ```
 Build: cmake -S . -B build && cmake --build build -j   (needs SDL3)
-Run:   ./build/penguin [--rom file.rom] [--scale N] [--aspect] [--fullscreen] [--charset N] [--trace]
-       (default ROM: first *.rom in cwd). F10 pause, F11/Alt+Enter fullscreen, F12 quit (Esc is the MSX key).
-       Keys: arrows+space = cursor keys + joystick 1 (M = button B); F1-F5, letters etc. follow the MSX matrix.
+Run:   ./build/penguin [--rom file.rom] [--scale N|integer|fit] [--aspect [square|tv]] [--border on|off]
+       [--filter none|scanlines|smooth] [--fullscreen] [--volume 0-100] [--mute] [--set key=value] [--charset N] [--trace]
+       --scale N is the initial window size factor (not saved); --aspect alone = --scale fit.
+       (default ROM: first *.rom in cwd, then next to the executable)
+
+Hotkeys:  F9 menu (pauses) | F10 pause | F11 or Alt+Enter fullscreen | F12 quit
+          F6 save state | F7 load state | F8 next slot (1-9) | Esc is the MSX Esc key
+Default controls: arrows = joystick + cursor keys, Space = trigger, M = button B, F1/F5 and letters = MSX keys;
+          gamepad d-pad = directions, A = trigger, B = button B. All remappable in the menu (Controls).
+Menu: Resume, Scale, Aspect, Border, Filter, Fullscreen, Volume, Mute, Controls, Save state, Load state, State slot,
+      Reset, Quit. Arrows/Enter/Esc or gamepad d-pad/A/B. In Controls: Enter = capture, Del = clear, Esc cancels.
+
+Settings: settings.ini in the SDL pref dir (Linux ~/.local/share/penguin-adventure/, Windows %APPDATA%\penguin-adventure\).
+  key = value, '#' comments, unknown keys ignored, missing keys use defaults. CLI flags override; changes in the menu are saved.
+  scale = integer|fit        aspect = square|tv (8:7)     border = on|off      filter = none|scanlines|smooth
+  fullscreen = on|off        volume = 0-100 (default 80)  mute = on|off        slot = 1-9
+  bind.<up|down|left|right|a|b|f1|f5> = key1, key2, gamepad   (SDL scancode names; gamepad button e.g. dpup/a/b/start or
+                                                               axis like leftx-/lefty+; '-' = none)
+Savestates: <pref dir>/state/<ROM CRC32>/state<N>.sav; refused when the ROM, format version or build differ.
+  Loading and Reset are disabled while --record or a --replay is running (keeps recordings replay-exact).
+Headless frontend picture: --headless --frames N --dump-screen N:out.png [--screen-size WxH] [--set filter=scanlines]
+  [--screen-menu none|main|controls|capture|osd]   (same video path as the window, into an offscreen surface)
 Headless: ./build/penguin --headless --frames N --input script.txt
           [--dump-frame N:out.png|.ppm]... [--dump-ram N:file] [--wav out.wav] [--trace]
           Input script lines: "<frame> <key> down|up". Key names: 0-9, a-z, space, return, esc, tab, bs, del, ins,
           home, stop, select, left, up, down, right, shift, ctrl, graph, caps, code, f1-f5, joy_up/down/left/right/a/b.
-Tests: ctest --test-dir build   (z80_unit; z80_zexdoc if ~/.cache/penguin-adventure/zexdoc.com exists; boot600 if a .rom is in the repo root)
+Tests: ctest --test-dir build   (savestate; z80_unit; z80_zexdoc if ~/.cache/penguin-adventure/zexdoc.com exists; boot600 if a .rom is in the repo root)
 ```
 
 ## Recompiler

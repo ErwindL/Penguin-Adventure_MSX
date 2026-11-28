@@ -98,6 +98,17 @@ int  msx_key_by_name(const char *name, int *row, int *bit);  /* 0 ok, -1 unknown
 void msx_key_set(const char *name, int down);
 uint8_t msx_snsmat(int row);
 
+/* savestates (state.c): frame boundaries only; the frontend does the file I/O */
+enum { MSX_STATE_TRUNCATED = -1, MSX_STATE_BAD_MAGIC = -2, MSX_STATE_BAD_VERSION = -3, MSX_STATE_BAD_SIZE = -4, MSX_STATE_WRONG_ROM = -5 };
+#include <stddef.h>
+uint32_t msx_crc32(const uint8_t *p, size_t n);
+uint32_t msx_rom_crc32(void);                          /* CRC32 of the loaded (power-of-two padded) ROM image */
+size_t msx_state_size(void);                           /* bytes needed by msx_state_save */
+size_t msx_state_save(uint8_t *buf, size_t cap);       /* returns bytes written, 0 if cap is too small */
+int  msx_state_load(const uint8_t *buf, size_t len);   /* 0 ok, else MSX_STATE_*; the machine is untouched on error */
+const char *msx_state_strerror(int err);
+uint32_t vdp_backdrop(void);                           /* XRGB of the backdrop colour (R7 low nibble) */
+
 /* images */
 int msx_write_ppm(const char *path, const uint32_t *fb, int w, int h);
 int msx_write_png(const char *path, const uint32_t *fb, int w, int h);

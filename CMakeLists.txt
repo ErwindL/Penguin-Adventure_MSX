@@ -11,7 +11,7 @@ if(PENGUIN_TRACE)
   add_compile_definitions(RT_TRACE)
 endif()
 
-add_library(msxrt STATIC runtime/z80.c runtime/machine.c runtime/bios.c runtime/vdp.c runtime/psg.c runtime/keys.c runtime/image.c runtime/engine.c)
+add_library(msxrt STATIC runtime/z80.c runtime/machine.c runtime/bios.c runtime/vdp.c runtime/psg.c runtime/keys.c runtime/image.c runtime/engine.c runtime/state.c)
 target_include_directories(msxrt PUBLIC runtime)
 target_link_libraries(msxrt PUBLIC m)
 
@@ -26,7 +26,7 @@ set(PENGUIN_ROM "${_default_rom0}" CACHE FILEPATH "Penguin Adventure ROM (SHA-1 
 find_package(Python3 COMPONENTS Interpreter)
 
 find_package(SDL3 REQUIRED CONFIG)
-add_executable(penguin src/main.c src/diff.c)
+add_executable(penguin src/main.c src/diff.c src/gui.c src/settings.c src/menu.c src/video.c src/font.c src/savestate.c)
 target_link_libraries(penguin PRIVATE msxrt SDL3::SDL3 m)
 
 set(HAVE_RECOMP OFF)
@@ -87,6 +87,10 @@ if(PENGUIN_ROM AND EXISTS "${PENGUIN_ROM}")
     target_link_libraries(test_interp_play PRIVATE penguin_recomp msxrt)
     add_test(NAME interp_play COMMAND test_interp_play "${PENGUIN_ROM}" "${CMAKE_SOURCE_DIR}/tests/input_play.txt" 3000)
     set_tests_properties(interp_play PROPERTIES TIMEOUT 300)
+    add_executable(test_savestate tests/test_savestate.c)
+    target_link_libraries(test_savestate PRIVATE penguin_recomp msxrt)
+    add_test(NAME savestate COMMAND test_savestate "${PENGUIN_ROM}" "${CMAKE_SOURCE_DIR}/tests/input_play.txt" 2000 3000)
+    set_tests_properties(savestate PROPERTIES TIMEOUT 300)
     add_test(NAME blocks_random COMMAND test_blocks "${PENGUIN_ROM}" 16)
     set_tests_properties(blocks_random PROPERTIES TIMEOUT 900)
     add_test(NAME diff_recomp COMMAND penguin --rom "${PENGUIN_ROM}" --headless --diff --frames 9000

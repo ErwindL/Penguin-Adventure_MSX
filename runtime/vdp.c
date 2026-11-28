@@ -7,6 +7,7 @@ static const uint32_t PAL[16] = {
     0xFC5554, 0xFF7978, 0xD4C154, 0xE6CE80, 0x21B03B, 0xC95BBA, 0xCCCCCC, 0xFFFFFF };
 
 #define V msx.vdp
+uint32_t vdp_backdrop(void) { return PAL[msx.vdp.reg[7] & 15]; }
 static void update_irq(void) { msx.cpu.irq = ((V.status & 0x80) && (V.reg[1] & 0x20)) ? 1 : 0; }
 
 void vdp_write_reg(int r, uint8_t v) { V.reg[r & 7] = v; update_irq(); }
