@@ -3,7 +3,7 @@
 #include "diff.h"
 #include <stdlib.h>
 #include <string.h>
-#include <time.h>
+#include <SDL3/SDL_timer.h>
 
 enum { C_CPU, C_CYCLES, C_RAM, C_VRAM, C_VDP, C_PSG, C_BANK, C_N };
 static const char *cname[C_N] = {"cpu registers", "cycles", "RAM C000-FFFF", "VRAM", "VDP registers", "PSG registers", "mapper banks"};
@@ -29,7 +29,7 @@ static void digest(Dig *d) {
     d->h[C_PSG] = h;
     d->h[C_BANK] = fnv(0xcbf29ce484222325ull, msx.bank, 4);
 }
-static double now(void) { struct timespec t; clock_gettime(CLOCK_MONOTONIC, &t); return (double)t.tv_sec + (double)t.tv_nsec * 1e-9; }
+static double now(void) { return (double)SDL_GetTicksNS() * 1e-9; }
 
 static void run_to(int engine, int frames, void (*apply)(int), void (*reset_events)(void), Dig *out, Dig *cmp, int *bad_frame, double *secs) {
     rt_set_engine(engine); reset_events(); msx_reset();

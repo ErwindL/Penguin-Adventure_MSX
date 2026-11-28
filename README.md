@@ -28,4 +28,33 @@ Verify:  ./build/penguin --headless --diff --frames 9000 --input tests/input_pla
 Input script: "<frame> <key> down|up", also "<frame> poke <hex addr> <hex val>" (RAM write, for tests)
 ```
 
+## Recording play sessions (regression tests)
+```
+Record:   ./build/penguin --record tests/recordings/<name>.txt     (play normally; the file is written on exit: window close, F12 or Ctrl+C)
+          Each MSX key/joystick change is stored as "<frame> <key> down|up", applied only at frame boundaries, so playback is exact.
+Replay:   ./build/penguin --replay tests/recordings/<name>.txt [--speed N]   (watch it; N = fast-forward factor; live input is ignored until the script ends)
+Regression tests: every tests/recordings/*.txt is registered as ctest "diff_<name>" (interpreter vs recompiled, last event frame + 300 frames) the next time cmake runs.
+Coverage: ./build/penguin --headless --frames N --input rec.txt --coverage-out rec.cov    (recompiled engine; lists executed native block labels)
+          python3 -I tools/coverage.py [--missing] a.cov b.cov | dir/     (merged executed/total labels, per ROM bank)
+```
+
+## Windows build (cross-compiled from Linux)
+
+Needs mingw-w64 (x86_64-w64-mingw32-gcc), the host python3, and the SDL3 mingw development
+release (SDL3-devel-3.x.y-mingw.tar.gz from https://github.com/libsdl-org/SDL/releases),
+extracted into its own directory.
+
+    cmake -S . -B build-win -DCMAKE_TOOLCHAIN_FILE=cmake/toolchain-mingw64.cmake \
+          -DSDL3_DIR=<SDL3-x.y.z>/x86_64-w64-mingw32/lib/cmake/SDL3
+    cmake --build build-win -j
+
+This gives build-win/penguin.exe with SDL3.dll next to it. libgcc and the C runtime are linked
+statically, so only SDL3.dll is needed. Headless tests also run under wine:
+`wine build-win/penguin.exe --headless --diff --frames 3000 --input tests/input_play.txt`.
+
+Package: `tools/package-windows.sh [<SDL3>/x86_64-w64-mingw32]` builds and writes
+dist/penguin-windows-x64.zip (exe, SDL3.dll, SDL3 zlib licence, short readme). The ROM is not
+included. Without --rom, penguin looks for *.rom in the current directory and then in the
+directory of the exe.
+
 See `docs/analysis.md` for the ROM analysis.

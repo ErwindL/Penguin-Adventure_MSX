@@ -9,3 +9,5 @@ build/
 *.til
 __pycache__/
 *.pyc
+build*/
+dist/

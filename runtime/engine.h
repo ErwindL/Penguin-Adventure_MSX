@@ -32,6 +32,9 @@ typedef struct { uint8_t bank; uint16_t pc; uint64_t count; } RtMiss;
 extern RtMiss rt_miss[256]; extern int rt_nmiss;
 extern uint64_t rt_bios_steps, rt_ram_steps;
 void rt_report(FILE *f);                     /* coverage summary */
+extern uint8_t (*rt_covmap)[0x8000];         /* non-NULL: RT_POLL records executed block labels, [bank][pc - 0x4000] */
+void rt_cov_enable(void);
+int  rt_cov_write(const char *path);         /* "# labels N" / "# bank B total N" / "E <bank hex> <pc hex>" lines; 0 on success */
 void rt_print_ring(FILE *f, int n);
 #ifdef RT_TRACE
 extern int rt_trace_mode;   /* 1 record polls, 2 compare against the recording and report the first mismatch */
@@ -56,7 +59,8 @@ void rt_trace_poll(uint16_t pc);
 #else
 #define RT_TRACE_POLL(P) ((void)0)
 #endif
-#define RT_POLL(P) do { RT_TRACE_POLL(P); if (__builtin_expect(z->cycles >= z->next_event || (z->ei_pending | (z->irq & z->iff1)), 0)) { if (rt_boundary(P)) return; } } while (0)
+static inline void rt_cov_hit(uint16_t pc) { rt_covmap[msx.bank[(pc - 0x4000u) >> 13]][pc - 0x4000u] = 1; }
+#define RT_POLL(P) do { RT_TRACE_POLL(P); if (__builtin_expect(rt_covmap != 0, 0)) rt_cov_hit(P); if (__builtin_expect(z->cycles >= z->next_event || (z->ei_pending | (z->irq & z->iff1)), 0)) { if (rt_boundary(P)) return; } } while (0)
 static inline void rt_push16(Z80 *z, uint16_t v) { z->sp--; mem_write8(z->sp, (uint8_t)(v >> 8)); z->sp--; mem_write8(z->sp, (uint8_t)v); }
 static inline uint16_t rt_pop16(Z80 *z) { uint8_t l = mem_read8(z->sp++); uint8_t h = mem_read8(z->sp++); return (uint16_t)(l | h << 8); }
 static inline void rt_write16(uint16_t a, uint16_t v) { mem_write8(a, (uint8_t)v); mem_write8((uint16_t)(a + 1), (uint8_t)(v >> 8)); }

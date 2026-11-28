@@ -146,3 +146,20 @@ void rt_report(FILE *f) {
     for (int i = 0; i < rt_nmiss && i < 256; i++)
         fprintf(f, "  MISS bank %d pc %04X (%llu steps)\n", rt_miss[i].bank, rt_miss[i].pc, (unsigned long long)rt_miss[i].count);
 }
+
+uint8_t (*rt_covmap)[0x8000];
+void rt_cov_enable(void) { if (!rt_covmap) rt_covmap = calloc(16, 0x8000); }
+int rt_cov_write(const char *path) {
+    FILE *f = fopen(path, "w"); if (!f) { perror(path); return -1; }
+    int tot[16] = {0};
+    for (int j = 0; j < reg_n; j++) tot[reg_tab[j].bank & 15]++;
+    fprintf(f, "# penguin block coverage: native block labels executed (recompiled engine)\n# labels %d\n", reg_n);
+    for (int b = 0; b < 16; b++) if (tot[b]) fprintf(f, "# bank %d total %d\n", b, tot[b]);
+    int hit = 0;
+    for (int j = 0; j < reg_n; j++)
+        if (rt_covmap && rt_covmap[reg_tab[j].bank & 15][reg_tab[j].pc - 0x4000u]) { fprintf(f, "E %X %04X\n", reg_tab[j].bank, reg_tab[j].pc); hit++; }
+        else fprintf(f, "M %X %04X\n", reg_tab[j].bank, reg_tab[j].pc);   /* not executed (for coverage.py --missing) */
+    fclose(f);
+    fprintf(stderr, "coverage: %d of %d native block labels executed -> %s\n", hit, reg_n, path);
+    return 0;
+}
