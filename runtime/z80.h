@@ -17,6 +17,7 @@ struct Z80 {
     uint8_t ei_pending;             /* interrupts are not accepted right after EI */
     uint8_t irq;                    /* maskable interrupt line (level) */
     uint8_t m1_wait;                /* extra T-states per M1 cycle (MSX: 1) */
+    uint8_t blockmode;              /* 1: z80_step neither accepts IRQs nor calls event(); the engine polls at block boundaries */
     uint64_t cycles;                /* T-states executed; recompiled code may add to this too */
     uint64_t next_event;            /* when cycles >= next_event, event() is called */
     void *ud;
@@ -43,6 +44,7 @@ void z80_init(Z80 *z);                    /* tables + reset state (callbacks unt
 void z80_reset(Z80 *z);
 int  z80_step(Z80 *z);                    /* one instruction (or interrupt accept / HLE hook); returns T-states */
 void z80_run_until(Z80 *z, uint64_t cycles);
+void z80_irq_accept(Z80 *z);              /* take the maskable interrupt now (pushes pc, jumps to 0038h or the IM2 vector) */
 void z80_push16(Z80 *z, uint16_t v);
 uint16_t z80_pop16(Z80 *z);
 #endif

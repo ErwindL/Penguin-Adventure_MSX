@@ -9,6 +9,136 @@
     3
    ],
    "reason": "Konami Game Master hook (header 'CD' at 4010h points here); not reached in normal play"
+  },
+  {
+   "bank": 1,
+   "addr": "7730",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 00:451C; instruction start in listing.txt"
+  },
+  {
+   "bank": 0,
+   "addr": "5166",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 02:966B; instruction start in listing.txt"
+  },
+  {
+   "bank": 0,
+   "addr": "5AAD",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 02:96C4; instruction start in listing.txt"
+  },
+  {
+   "bank": 0,
+   "addr": "5AE6",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 02:96C9; instruction start in listing.txt"
+  },
+  {
+   "bank": 3,
+   "addr": "B48D",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 02:9DBA; instruction start in listing.txt"
+  },
+  {
+   "bank": 0,
+   "addr": "58F0",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 02:9ECF; instruction start in listing.txt"
+  },
+  {
+   "bank": 0,
+   "addr": "592C",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 02:9ECF; instruction start in listing.txt"
+  },
+  {
+   "bank": 3,
+   "addr": "A001",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 02:9FC9 (fall-through across the 8000/A000 window edge); instruction start in listing.txt"
+  },
+  {
+   "bank": 0,
+   "addr": "41CD",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 03:A669; instruction start in listing.txt"
+  },
+  {
+   "bank": 1,
+   "addr": "7D74",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 03:AFBD; instruction start in listing.txt"
+  },
+  {
+   "bank": 1,
+   "addr": "62E0",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 03:B5E1; instruction start in listing.txt"
+  },
+  {
+   "bank": 1,
+   "addr": "6DA2",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 03:BA2F; instruction start in listing.txt"
+  },
+  {
+   "bank": 1,
+   "addr": "6D7C",
+   "state": [
+    1,
+    2,
+    3
+   ],
+   "reason": "cross-window jump target from 03:BA2F; instruction start in listing.txt"
   }
  ],
  "no_return": [],

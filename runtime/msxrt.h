@@ -38,6 +38,7 @@ typedef struct {
     uint8_t bios[0x4000];        /* fake BIOS image (page 0) */
     uint8_t *rom; uint32_t rom_size, rom_mask;  /* rom_mask = banks-1 */
     uint8_t bank[4];             /* ASCII8: banks for 4000/6000/8000/A000 */
+    uint32_t bank_changes;       /* number of mapper writes that changed a bank (diagnostics) */
     Vdp vdp; Psg psg;
     uint8_t keys[11];            /* bit set = pressed */
     uint8_t joy[2];              /* bit0 up 1 down 2 left 3 right 4 A 5 B, set = pressed */
@@ -45,6 +46,7 @@ typedef struct {
     uint32_t fb[MSX_SCREEN_H][MSX_SCREEN_W];  /* XRGB8888, rendered at each vblank */
     uint64_t frame;              /* vblanks so far */
     uint64_t next_vblank;
+    uint8_t stop;                /* set when a vblank was processed; msx_run_frame returns */
     int16_t audio[MSX_AUDIO_RING]; uint32_t a_wr, a_rd;
     /* options / diagnostics */
     int trace, charset;          /* charset byte at 002Bh (0 = Japanese) */
@@ -58,7 +60,7 @@ extern MSX msx;
 /* machine */
 int  msx_load_rom(const char *path);
 void msx_reset(void);                    /* sets up RAM/hooks, calls cart INIT (4002h) by setting PC */
-void msx_run_frame(void);                /* run until the next vblank has been processed */
+void msx_run_frame(void);                /* run until the next vblank has been processed (engine: rt_engine) */
 void msx_sync(void);                     /* process scheduled events (recompiled code calls after adding cycles) */
 int  msx_audio_read(int16_t *out, int max);
 
@@ -72,7 +74,6 @@ void    io_out(uint16_t port, uint8_t v);
 /* interpreter */
 int  interp_step(void);                          /* one instruction (or IRQ accept / BIOS HLE) */
 void interp_run_until(uint64_t cycles);
-void interp_call(uint16_t addr);                 /* run Z80 code at addr until it returns (nested) */
 
 /* BIOS HLE: if addr is a BIOS entry, run C handler and RET. Returns 1 (always handles page 0). */
 int  bios_hle(uint16_t addr);

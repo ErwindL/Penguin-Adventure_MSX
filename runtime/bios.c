@@ -7,22 +7,6 @@
 
 static void ret(Z80 *z) { z->pc = z80_pop16(z); z->cycles += 10; }
 
-static void keyint(Z80 *z) {
-    Z80 s = *z;  /* BIOS pushes all registers, pops them at the end */
-    interp_call(0xFD9A);                       /* CALL H.KEYI */
-    uint8_t st = vdp_read_status();            /* IN A,(99h) */
-    if (st & 0x80) {
-        interp_call(0xFD9F);                   /* CALL H.TIMI */
-        uint16_t j = (uint16_t)(msx.ram[0xFC9E] | msx.ram[0xFC9F] << 8); j++;
-        msx.ram[0xFC9E] = (uint8_t)j; msx.ram[0xFC9F] = j >> 8;
-    }
-    memcpy(z->r, s.r, 8); memcpy(z->r2, s.r2, 8);
-    z->ix = s.ix; z->iy = s.iy; z->i = s.i; z->sp = s.sp;
-    z->pc = z80_pop16(z);                      /* EI; RETI */
-    z->iff1 = z->iff2 = 1; z->ei_pending = 1;
-    z->cycles += 100;
-}
-
 static int joydir(int m) {
     static const int t[16] = {0, 1, 5, 0, 7, 8, 6, 7, 3, 2, 4, 3, 0, 1, 5, 0};
     return t[m & 15];
@@ -33,7 +17,6 @@ int bios_hle(uint16_t addr) {
     msx.bios_calls++;
     if (msx.trace && msx.log) fprintf(msx.log, "BIOS %04X AF=%04X BC=%04X DE=%04X HL=%04X\n", addr, Z_AF(z), Z_BC(z), Z_DE(z), Z_HL(z));
     switch (addr) {
-    case 0x0038: keyint(z); return 1;
     case 0x0020: { /* DCOMPR */
         uint16_t hl = Z_HL(z), de = Z_DE(z);
         RF = (uint8_t)((RF & (FL_C ^ 0xFF)) | FL_N);

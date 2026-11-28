@@ -1,29 +1,42 @@
 /* Frontend: SDL3 window/audio/input, or --headless for tests. */
 #include "msxrt.h"
+#include "engine.h"
+#include "diff.h"
+#ifdef PENGUIN_RECOMP
+int rt_generated_init(void);   /* build/generated/recomp_tab.c */
+#endif
 #include <SDL3/SDL.h>
 #include <stdlib.h>
 #include <string.h>
 #include <glob.h>
 #include <math.h>
 
-typedef struct { int frame; char key[32]; int down; int applied; } InEv;
+typedef struct { int frame; char key[32]; int down; int applied; int poke_addr, poke_val; } InEv;
 static InEv *evs; static int nev;
 
 static int load_script(const char *path) {
     FILE *f = fopen(path, "r"); if (!f) { perror(path); return -1; }
     char line[256];
     while (fgets(line, sizeof line, f)) {
-        int fr; char k[32], d[16];
+        int fr; char k[32], d[16]; unsigned pa = 0, pv = 0;
         if (line[0] == '#') continue;
+        if (sscanf(line, "%d poke %x %x", &fr, &pa, &pv) == 3) {   /* "<frame> poke <hex addr> <hex value>": RAM write (testing) */
+            evs = realloc(evs, sizeof(InEv) * (size_t)(nev + 1));
+            memset(&evs[nev], 0, sizeof(InEv)); evs[nev].frame = fr; snprintf(evs[nev].key, sizeof evs[nev].key, "poke");
+            evs[nev].poke_addr = (int)(pa & 0xFFFF); evs[nev].poke_val = (int)(pv & 0xFF); nev++; continue;
+        }
         if (sscanf(line, "%d %31s %15s", &fr, k, d) != 3) continue;
         evs = realloc(evs, sizeof(InEv) * (size_t)(nev + 1));
+        memset(&evs[nev], 0, sizeof(InEv));
         evs[nev].frame = fr; snprintf(evs[nev].key, sizeof evs[nev].key, "%s", k); evs[nev].down = !strcmp(d, "down"); nev++;
     }
     fclose(f); return 0;
 }
 static void apply_events(int frame) {
-    for (int i = 0; i < nev; i++) if (!evs[i].applied && evs[i].frame <= frame) { evs[i].applied = 1; msx_key_set(evs[i].key, evs[i].down); }
+    for (int i = 0; i < nev; i++) if (!evs[i].applied && evs[i].frame <= frame) { evs[i].applied = 1; if (!strcmp(evs[i].key, "poke")) { if (evs[i].poke_addr >= 0xC000) msx.ram[evs[i].poke_addr] = (uint8_t)evs[i].poke_val; } else msx_key_set(evs[i].key, evs[i].down); }
 }
+
+static void reset_events(void) { for (int i = 0; i < nev; i++) evs[i].applied = 0; }
 
 static void put_le(FILE *f, uint32_t v, int n) { for (int i = 0; i < n; i++) fputc((v >> (8 * i)) & 255, f); }
 static int write_wav(const char *path, const int16_t *s, size_t n) {
@@ -153,12 +166,12 @@ static int gui(int scale, int aspect, int fullscreen) {
 
 static void usage(void) {
     puts("usage: penguin [--rom file] [--charset N] [--scale N] [--aspect] [--fullscreen] [--trace]\n"
-         "       [--headless --frames N [--dump-frame N:path.png|.ppm]... [--dump-ram N:path]... [--input script] [--wav path]]");
+         "       [--engine interp|recomp] [--headless --frames N [--diff] [--dump-frame N:path.png|.ppm]... [--dump-ram N:path]... [--input script] [--wav path]]");
 }
 
 int main(int argc, char **argv) {
     const char *rom = NULL, *script = NULL, *wav = NULL;
-    int hl = 0, frames = 600, scale = 3, aspect = 0, fs = 0, charset = 0, trace = 0;
+    int hl = 0, dodiff = 0, engine = -1, frames = 600, scale = 3, aspect = 0, fs = 0, charset = 0, trace = 0;
     Dump fd[16], rd[16]; int nfd = 0, nrd = 0;
     for (int i = 1; i < argc; i++) {
         const char *a = argv[i];
@@ -173,6 +186,8 @@ int main(int argc, char **argv) {
         else if (!strcmp(a, "--aspect")) aspect = 1;
         else if (!strcmp(a, "--fullscreen")) fs = 1;
         else if (!strcmp(a, "--trace")) trace = 1;
+        else if (!strcmp(a, "--diff")) dodiff = 1;
+        else if (!strcmp(a, "--engine")) { const char *e = ARG; engine = !strcmp(e, "interp") ? RT_INTERP : !strcmp(e, "recomp") ? RT_RECOMP : -2; if (engine == -2) { usage(); return 2; } }
         else if ((!strcmp(a, "--dump-frame") || !strcmp(a, "--dump-ram")) && i + 1 < argc) {
             const char *v = argv[++i]; Dump *d = !strcmp(a, "--dump-frame") ? &fd[nfd < 16 ? nfd++ : 15] : &rd[nrd < 16 ? nrd++ : 15];
             const char *c = strchr(v, ':'); if (!c) { usage(); return 2; }
@@ -188,8 +203,18 @@ int main(int argc, char **argv) {
     if (!rom) { fprintf(stderr, "no ROM given and no .rom in cwd\n"); return 2; }
     if (msx_load_rom(rom)) { fprintf(stderr, "cannot read ROM %s\n", rom); return 2; }
     msx.charset = charset; msx.trace = trace; msx.log = stderr;
+#ifdef PENGUIN_RECOMP
+    if (rt_generated_init()) fprintf(stderr, "recompiled engine unavailable for this ROM; using the interpreter\n");
+#endif
+    if (engine < 0) engine = rt_available() ? RT_RECOMP : RT_INTERP;
+    if (rt_set_engine(engine)) { fprintf(stderr, "engine 'recomp' is not available (no ROM at configure time?)\n"); return 2; }
     msx_reset();
     if (script && load_script(script)) return 2;
-    if (hl) return headless(frames, fd, nfd, rd, nrd, wav);
+    if (dodiff) return diff_run(frames, apply_events, reset_events);
+    if (hl) {
+        int r = headless(frames, fd, nfd, rd, nrd, wav);
+        if (rt_engine == RT_RECOMP && (msx.trace || rt_nmiss > 0)) rt_report(stdout);
+        return r;
+    }
     return gui(scale, aspect, fs);
 }
