@@ -1,5 +1,10 @@
 # Penguin Adventure — native port (static recompilation, in progress)
 
+<p align="center">
+  <img src="docs/images/title.png" width="420" alt="Title screen">
+  <img src="docs/images/gameplay.png" width="420" alt="Gameplay">
+</p>
+
 Bring your own ROM: `Penguin Adventure (1986)(Konami)(JP)[RC-743].rom` (ASCII8 dump, SHA-1 fa6c059e14092d023b1f9f2df28e482f966287db). The ROM is not part of this repository.
 
 Status: playable on Linux and Windows. The game runs on statically recompiled C code (Z80→C), verified per frame against the built-in interpreter (82.8% of the code covered by lockstep tests).
